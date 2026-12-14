@@ -20,6 +20,8 @@ const episodes = globSync("content/*/ep*.md")
       title,
       date,
       summary,
+      transcript = "",
+      guide = {},
       clips = [],
       terms = Object.keys(cards),
     } = parse(header);
@@ -79,6 +81,8 @@ const episodes = globSync("content/*/ep*.md")
       summary,
       toc,
       sections,
+      transcript,
+      guide: Object.entries(guide).map(([time, text]) => ({ time, text })),
       clips,
       details,
       terms,

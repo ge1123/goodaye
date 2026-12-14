@@ -46,6 +46,35 @@ function swipe(e: TouchEvent) {
       <h2 :id="'section' + i">{{ name }}</h2>
       <div v-html="episode.sections[i]"></div>
       <template v-if="name === '逐字稿節錄'">
+        <template v-if="episode.transcript">
+          <a
+            class="full-text"
+            :href="episode.transcript"
+            target="_blank"
+            rel="noopener"
+            >閱讀整集逐字稿 ↗</a
+          >
+          <details class="guide" v-if="episode.guide.length">
+            <summary>
+              全集時間導覽 · AI 摘要（{{ episode.guide.length }} 段）
+            </summary>
+            <small
+              >點時間開啟站外原文。若瀏覽器未定位，請在來源頁搜尋該時間。</small
+            >
+            <p v-for="row in episode.guide" :key="row.time">
+              <a
+                :href="
+                  episode.transcript +
+                  '#:~:text=' +
+                  encodeURIComponent(row.time.replace(/^0/, ''))
+                "
+                target="_blank"
+                rel="noopener"
+                >{{ row.time }}</a
+              ><span>{{ row.text }}</span>
+            </p>
+          </details>
+        </template>
         <small class="hint">點擊時間查看解說，點擊畫線詞彙查看字卡。</small>
         <div
           v-for="(c, index) in episode.clips"
