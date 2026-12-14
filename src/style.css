@@ -356,11 +356,17 @@ article ul {
   text-indent: 0;
 }
 .stamp {
-  color: var(--soft);
+  display: inline-block;
+  background: var(--mint);
+  color: var(--green);
+  padding: 0.18em 0.48em;
+  border-radius: 0.36em;
+  white-space: nowrap;
   font:
     0.8em ui-monospace,
     monospace;
-  margin-right: 0.85em;
+  font-weight: 650;
+  margin-right: 0.65em;
   font-variant-numeric: tabular-nums;
 }
 .verbatim {
