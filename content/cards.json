@@ -1170,5 +1170,162 @@
     "aliases": [
       "push out到可能其他的公司去做"
     ]
+  },
+  "聯發科": {
+    "group": "公司",
+    "title": "聯發科｜MediaTek",
+    "description": "設計手機、網路及其他裝置使用的晶片。",
+    "company": true,
+    "ticker": "2454",
+    "related": [
+      "IC設計"
+    ]
+  },
+  "大立光": {
+    "group": "公司",
+    "title": "大立光｜Largan",
+    "description": "光學鏡頭製造商。節目以光學對準為例提及這家公司，未交代供貨關係。",
+    "company": true,
+    "ticker": "3008",
+    "related": [
+      "FAU"
+    ]
+  },
+  "Morgan Stanley": {
+    "group": "公司",
+    "title": "Morgan Stanley｜摩根士丹利",
+    "description": "提供投資銀行、證券與研究服務。研究報告裡的政策情境仍須對照主管機關的正式文件。",
+    "company": true,
+    "ticker": "MS",
+    "related": [
+      "Rumor"
+    ]
+  },
+  "Broadcom": {
+    "group": "公司",
+    "title": "Broadcom｜博通",
+    "description": "產品包括交換器晶片，以及用於高速光模組的數位訊號處理器。",
+    "company": true,
+    "ticker": "AVGO",
+    "related": [
+      "DSP",
+      "光模組"
+    ],
+    "possible": [
+      "BRACOM"
+    ]
+  },
+  "Marvell": {
+    "group": "公司",
+    "title": "Marvell Technology",
+    "description": "設計資料中心互連晶片，包括光模組的數位訊號處理器和跨阻放大器。",
+    "company": true,
+    "ticker": "MRVL",
+    "related": [
+      "DSP",
+      "TIA"
+    ]
+  },
+  "MaxLinear": {
+    "group": "公司",
+    "title": "MaxLinear",
+    "description": "通訊晶片設計公司，產品包括整合驅動電路的光模組 DSP。",
+    "company": true,
+    "ticker": "MXL",
+    "related": [
+      "DSP",
+      "光模組"
+    ]
+  },
+  "Token Maxing": {
+    "group": "投資與產業用語",
+    "title": "Token Maxing｜大量使用模型",
+    "description": "節目用來形容盡量放寬模型用量，讓 AI 多嘗試、多推理的做法。Token 是模型處理文字時切分的單位。",
+    "related": [
+      "地端部署",
+      "ROI"
+    ]
+  },
+  "排擠效應": {
+    "group": "投資與產業用語",
+    "title": "排擠效應",
+    "description": "資源有限時，一種用途占得愈多，能分給其他用途的部分就愈少。",
+    "related": [
+      "Bottleneck",
+      "Lead Time"
+    ]
+  },
+  "BOM": {
+    "group": "投資與產業用語",
+    "title": "BOM｜物料清單",
+    "description": "列出製作一件產品所需的零件及數量。用數量乘上各自的單價再加總，就能估算材料成本。",
+    "related": [
+      "Component",
+      "ASP"
+    ]
+  },
+  "光模組": {
+    "group": "投資與產業用語",
+    "title": "光模組｜光收發模組",
+    "description": "在設備的電訊號與光纖傳送的光訊號之間做轉換。800G 表示每秒約 800 Gigabit 的傳輸速率。",
+    "related": [
+      "光通",
+      "DSP",
+      "EML",
+      "TIA"
+    ],
+    "aliases": [
+      "光收發模組",
+      "光的收發模組"
+    ]
+  },
+  "DSP": {
+    "group": "投資與產業用語",
+    "title": "DSP｜數位訊號處理器",
+    "description": "對數位訊號進行運算的晶片。在光模組裡，可用來補償傳輸造成的訊號失真。",
+    "related": [
+      "光模組",
+      "TIA"
+    ],
+    "aliases": [
+      "數位訊號的一個處理器"
+    ]
+  },
+  "EML": {
+    "group": "投資與產業用語",
+    "title": "EML｜電吸收調變雷射",
+    "description": "將雷射光源和電吸收調變器整合在一起，利用電訊號改變通過調變器的光強度。",
+    "related": [
+      "光模組",
+      "FAU"
+    ]
+  },
+  "FAU": {
+    "group": "投資與產業用語",
+    "title": "FAU｜光纖陣列單元",
+    "description": "把多根光纖固定在指定位置和間距，方便光纖與光學元件逐一對準。",
+    "related": [
+      "光模組"
+    ],
+    "aliases": [
+      "光纖陣列"
+    ]
+  },
+  "TIA": {
+    "group": "投資與產業用語",
+    "title": "TIA｜跨阻放大器",
+    "description": "將輸入電流轉成輸出電壓。在光接收端，輸入來自光偵測器。",
+    "related": [
+      "DSP",
+      "光模組"
+    ]
+  },
+  "高頻量化": {
+    "group": "投資與產業用語",
+    "title": "高頻量化交易",
+    "description": "利用程式快速處理行情、決定報價或下單。訊息傳輸和執行延遲都可能改變成交結果。",
+    "related": [
+      "Quantitative Analysis"
+    ]
   }
 }
