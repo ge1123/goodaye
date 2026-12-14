@@ -1861,7 +1861,8 @@
       "Pentier",
       "Parentier",
       "Parenteer",
-      "Pantheon"
+      "Pantheon",
+      "Plantier"
     ],
     "related": [
       "SI",
@@ -1899,6 +1900,38 @@
     "related": [
       "PE Ratio",
       "Fundamentals"
+    ]
+  },
+  "Netflix": {
+    "group": "公司",
+    "title": "Netflix｜網飛",
+    "description": "提供串流影音服務的公司。訂戶是否續訂會影響收入，獲利還取決於定價、內容成本與其他支出。",
+    "company": true,
+    "ticker": "NFLX"
+  },
+  "Permit": {
+    "group": "投資與產業用語",
+    "title": "Permit｜許可",
+    "description": "主管機關准許特定活動的文件。資料中心工程可能涉及多項許可，取得其中一項仍須確認其他開工條件。",
+    "related": [
+      "Data Center"
+    ]
+  },
+  "勝率": {
+    "group": "股票與財務名詞",
+    "title": "勝率",
+    "description": "獲利筆數占全部交易筆數的比例。比較兩組紀錄時，須用相同方式認定一筆交易和計入成本。",
+    "related": [
+      "期望值"
+    ]
+  },
+  "期望值": {
+    "group": "股票與財務名詞",
+    "title": "期望值",
+    "description": "把每種可能結果乘上各自的機率再加總。用歷史紀錄估計每筆平均損益時，樣本中的少數大額盈虧也會影響結果。",
+    "related": [
+      "勝率",
+      "風控"
     ]
   }
 }
