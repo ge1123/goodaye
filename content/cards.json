@@ -2008,5 +2008,45 @@
     "title": "年報",
     "description": "公司按年度整理的營運與財務資料。讀產品組合時，可以對照風險說明，看看哪些收入容易同時受到同一事件影響。",
     "related": ["Qualitative Analysis", "Quantitative Analysis"]
+  },
+  "CB": {
+    "group": "股票與財務名詞",
+    "title": "CB｜可轉換公司債",
+    "description": "公司發行的債券，持有人可依發行條件，在指定期間按約定方式轉換為股票。股價、利率及發行人的償債能力都可能影響債券價格。",
+    "related": ["破發", "股權稀釋"]
+  },
+  "破發": {
+    "group": "股票與財務名詞",
+    "title": "破發",
+    "description": "證券成交價跌到發行價以下。以可轉債為例，若每百元面額以 102 元發行，後來成交價為 101 元，雖然仍高於面額，已經破發。",
+    "related": ["CB"]
+  },
+  "ATM": {
+    "group": "股票與財務名詞",
+    "title": "ATM｜按市價發行股票",
+    "description": "At-the-market offering。公司透過銷售代理人按市場價格分批出售新股。公告的額度是上限，實際籌資金額取決於成交股數與售價。",
+    "related": ["股權稀釋", "EPS"]
+  },
+  "假除息": {
+    "group": "股票與財務名詞",
+    "title": "假除息",
+    "description": "市場對券商在正式除息前，先從擔保品計價中扣除股息的俗稱。這會影響擔保維持率，股息仍按原定時程發放。",
+    "related": ["Collateral", "流動性"]
+  },
+  "Oracle": {
+    "group": "公司",
+    "title": "Oracle｜甲骨文",
+    "description": "提供資料庫軟體、企業應用與雲端基礎設施服務。雲端業務涉及資料中心建設與運算設備投資。",
+    "related": ["Data Center", "CAPEX"],
+    "company": true,
+    "ticker": "ORCL"
+  },
+  "AAOI": {
+    "group": "公司",
+    "title": "Applied Optoelectronics｜應用光電",
+    "description": "生產光通訊元件與光收發模組，應用於資料中心等網路。擴充產能時，設備採購和客戶付款之間可能有時間差。",
+    "related": ["光模組", "ATM"],
+    "company": true,
+    "ticker": "AAOI"
   }
 }
