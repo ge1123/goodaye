@@ -814,5 +814,227 @@
       "資安",
       "Component"
     ]
+  },
+  "Meta": {
+    "group": "公司",
+    "title": "Meta Platforms",
+    "description": "經營 Facebook、Instagram 等服務。節目討論它能否讓社群用戶在自家裝置上使用 AI 助理。",
+    "company": true,
+    "ticker": "META",
+    "related": [
+      "Muse Charm",
+      "Agentic AI"
+    ]
+  },
+  "Apple": {
+    "group": "公司",
+    "title": "Apple",
+    "description": "推出 iPhone 與 Vision Pro。節目分別談到手機平台的規則和頭戴裝置的重量。",
+    "company": true,
+    "ticker": "AAPL",
+    "related": [
+      "Meta"
+    ]
+  },
+  "Alphabet": {
+    "group": "公司",
+    "title": "Alphabet｜Google 母公司",
+    "description": "Google 的母公司。此處列的是 A 類股代號。節目談到 Google 帳號與手機作業系統。",
+    "company": true,
+    "ticker": "GOOGL",
+    "related": [
+      "Meta"
+    ]
+  },
+  "Amazon": {
+    "group": "公司",
+    "title": "Amazon",
+    "description": "經營電商平台。主委用它說明平台為何在意誰能接觸購物顧客。",
+    "company": true,
+    "ticker": "AMZN",
+    "related": [
+      "Agentic AI"
+    ]
+  },
+  "Walmart": {
+    "group": "公司",
+    "title": "Walmart",
+    "description": "經營實體及線上零售。節目以日用品比價說明代理購物。",
+    "company": true,
+    "ticker": "WMT",
+    "related": [
+      "Agentic AI"
+    ]
+  },
+  "Best Buy": {
+    "group": "公司",
+    "title": "Best Buy",
+    "description": "以消費電子產品為主的零售商，節目用於舉例說明跨商店搜尋。",
+    "company": true,
+    "ticker": "BBY",
+    "related": [
+      "Agentic AI"
+    ]
+  },
+  "PayPal": {
+    "group": "公司",
+    "title": "PayPal",
+    "description": "提供線上支付服務。購物代理人能查價和能代為付款，涉及不同授權。",
+    "company": true,
+    "ticker": "PYPL",
+    "related": [
+      "Agentic AI"
+    ]
+  },
+  "台積電": {
+    "group": "公司",
+    "title": "台積電",
+    "description": "晶圓代工廠。此處列美國掛牌代號。節目用其產能作比較，未指明光波導的供應商。",
+    "company": true,
+    "ticker": "TSM",
+    "related": [
+      "Wafer"
+    ]
+  },
+  "Lumentum": {
+    "group": "公司",
+    "title": "Lumentum",
+    "description": "提供光通訊元件與雷射產品。聽眾同時持有其他光通訊相關公司。",
+    "company": true,
+    "ticker": "LITE",
+    "related": [
+      "光通",
+      "Coherent"
+    ]
+  },
+  "Coherent": {
+    "group": "公司",
+    "title": "Coherent",
+    "description": "業務涵蓋光通訊、雷射與材料。節目談到它和 Lumentum 的產業關聯。",
+    "company": true,
+    "ticker": "COHR",
+    "related": [
+      "光通",
+      "Lumentum"
+    ]
+  },
+  "康寧": {
+    "group": "公司",
+    "title": "Corning｜康寧",
+    "description": "生產特殊玻璃、光纖與光纜等產品。節目從光通訊角度討論這家公司。",
+    "company": true,
+    "ticker": "GLW",
+    "related": [
+      "光通"
+    ]
+  },
+  "Bloom Energy": {
+    "group": "公司",
+    "title": "Bloom Energy",
+    "description": "提供燃料電池發電系統。節目提及在資料中心用電端就近發電的情境。",
+    "company": true,
+    "ticker": "BE",
+    "related": [
+      "表後供電",
+      "Data Center"
+    ]
+  },
+  "Teradyne": {
+    "group": "公司",
+    "title": "Teradyne",
+    "description": "提供半導體等產品的自動化測試設備。原文保留聽眾口述轉錄的代號。",
+    "company": true,
+    "ticker": "TER",
+    "related": [
+      "設備股"
+    ]
+  },
+  "Muse Charm": {
+    "group": "投資與產業用語",
+    "title": "Muse Charm",
+    "description": "節目所說的鑰匙圈型 AI 裝置。主委用電子雞比喻外型，並設想透過語音和虛擬角色互動。",
+    "related": [
+      "Meta",
+      "Agentic AI"
+    ],
+    "aliases": [
+      "MuseCharm"
+    ]
+  },
+  "Agentic AI": {
+    "group": "投資與產業用語",
+    "title": "Agentic AI｜代理式人工智慧",
+    "description": "能依目標安排步驟，並在授權範圍內使用工具執行任務的 AI。例如先比價，再把訂單交給使用者確認。",
+    "related": [
+      "Muse Charm",
+      "Meta"
+    ],
+    "aliases": []
+  },
+  "光波導": {
+    "group": "投資與產業用語",
+    "title": "光波導｜Optical waveguide",
+    "description": "引導光沿指定路徑傳播的結構。在部分擴增實境眼鏡中，用來把顯示影像的光導向眼睛。",
+    "related": [
+      "Wafer",
+      "Component"
+    ],
+    "aliases": [
+      "Wave Guide"
+    ]
+  },
+  "Wafer": {
+    "group": "投資與產業用語",
+    "title": "Wafer｜晶圓",
+    "description": "製作元件的圓片基板。由元件需求回推基板數量時，要知道每片能產出多少合格元件。",
+    "related": [
+      "光波導",
+      "台積電"
+    ],
+    "aliases": [
+      "晶圓"
+    ]
+  },
+  "表後供電": {
+    "group": "投資與產業用語",
+    "title": "表後供電",
+    "description": "在電表靠用戶的一側供應電力，例如資料中心在場內發電供自己使用。用戶仍可能同時向電網購電。",
+    "related": [
+      "Bloom Energy",
+      "Data Center"
+    ],
+    "aliases": []
+  },
+  "動能": {
+    "group": "投資與產業用語",
+    "title": "動能交易",
+    "description": "依據近期價格的強弱，判斷走勢是否可能延續。觀察期間、進場時間和持有多久都會影響結果。",
+    "related": [
+      "FOMO",
+      "部位",
+      "風控"
+    ],
+    "aliases": [
+      "動能交易"
+    ]
+  },
+  "影像濾鏡": {
+    "group": "節目用語",
+    "title": "影像濾鏡｜Filter",
+    "description": "此處指調整畫面色彩的效果。提高飽和度會讓顏色看起來更鮮豔。",
+    "aliases": [
+      "放一個filter"
+    ]
+  },
+  "內容過濾": {
+    "group": "節目用語",
+    "title": "內容過濾｜Filter",
+    "description": "平台依規則或模型篩查內容。主委在此質疑重複出現的詐騙廣告為何沒有被攔下。",
+    "aliases": [
+      "放個filter"
+    ],
+    "related": [
+      "Meta"
+    ]
   }
 }
