@@ -1745,5 +1745,68 @@
     "related": [
       "沉沒成本"
     ]
+  },
+  "Anthropic": {
+    "group": "公司",
+    "title": "Anthropic",
+    "description": "開發 Claude 系列人工智慧模型與應用服務的公司。",
+    "company": true,
+    "related": [
+      "Compute",
+      "OpenAI"
+    ],
+    "possible": [
+      "Enthropic",
+      "Amthropic"
+    ]
+  },
+  "IPO": {
+    "group": "股票與財務名詞",
+    "title": "IPO｜首次公開發行",
+    "description": "公司第一次向一般投資人公開出售股票。若發行新股，款項由公司取得。若是原股東出售舊股，款項則歸出售的股東。",
+    "related": [
+      "S-1",
+      "股權稀釋"
+    ]
+  },
+  "S-1": {
+    "group": "股票與財務名詞",
+    "title": "S-1｜美國證券註冊申報表",
+    "description": "公司在美國辦理股票公開發行時常用的申報文件，可查閱業務、風險因素、募集資金用途與財務報表。初次送件時，發行價格可能尚未確定。",
+    "aliases": [
+      "S1"
+    ],
+    "related": [
+      "IPO"
+    ]
+  },
+  "股權稀釋": {
+    "group": "股票與財務名詞",
+    "title": "股權稀釋",
+    "description": "公司發行新股時，原股東若持股數不變，在全部股份中所占的比例就會下降。每股盈餘的變化還要看同期間的獲利。",
+    "related": [
+      "EPS",
+      "IPO"
+    ]
+  },
+  "Covered Call": {
+    "group": "股票與財務名詞",
+    "title": "Covered Call｜備兌買權",
+    "description": "持有股票，同時賣出對應數量的買權。賣方收取權利金，被指派履約時須依約定價格賣出股票，仍承受股價下跌風險。",
+    "possible": [
+      "cover call"
+    ],
+    "related": [
+      "機會成本"
+    ]
+  },
+  "Fortinet": {
+    "group": "公司",
+    "title": "Fortinet",
+    "description": "提供網路安全設備、軟體與服務，產品包括防火牆。",
+    "company": true,
+    "related": [
+      "資安"
+    ]
   }
 }
