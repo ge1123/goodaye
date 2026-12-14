@@ -2,12 +2,19 @@
   "Supply Chain": {
     "group": "供應鏈名詞",
     "title": "Supply Chain｜供應鏈",
-    "description": "從原料到組裝、交貨的各個環節。"
+    "description": "從原料到組裝、交貨的各個環節。",
+    "aliases": [
+      "供應鏈"
+    ]
   },
   "Component": {
     "group": "供應鏈名詞",
     "title": "Component｜零組件",
-    "description": "組成產品的個別零件。"
+    "description": "組成產品的個別零件。",
+    "aliases": [
+      "components",
+      "零組件"
+    ]
   },
   "Push Out": {
     "group": "供應鏈名詞",
@@ -19,6 +26,9 @@
       "Lead Time",
       "ASP",
       "Inventory"
+    ],
+    "aliases": [
+      "訂單遞延"
     ]
   },
   "Pull In": {
@@ -40,6 +50,9 @@
     "related": [
       "Long",
       "Short"
+    ],
+    "aliases": [
+      "交期"
     ]
   },
   "Long": {
@@ -50,6 +63,9 @@
     "related": [
       "Short",
       "Lead Time"
+    ],
+    "aliases": [
+      "長料"
     ]
   },
   "Short": {
@@ -60,6 +76,9 @@
     "related": [
       "Long",
       "Lead Time"
+    ],
+    "aliases": [
+      "短料"
     ]
   },
   "ASP": {
@@ -76,7 +95,13 @@
   "Spot Price": {
     "group": "供應鏈名詞",
     "title": "Spot Price｜現貨價",
-    "description": "近期可交貨的市場成交價。"
+    "description": "近期可交貨的市場成交價。",
+    "aliases": [
+      "現貨價格"
+    ],
+    "possible": [
+      "卸貨價格"
+    ]
   },
   "Contract Price": {
     "group": "供應鏈名詞",
@@ -113,12 +138,21 @@
     "related": [
       "Roadmap",
       "GPU"
+    ],
+    "aliases": [
+      "輝達"
     ]
   },
   "Jensen Huang": {
     "group": "AI 與半導體名詞",
     "title": "Jensen Huang｜黃仁勳",
-    "description": "輝達共同創辦人，節目稱他為老黃。"
+    "description": "輝達共同創辦人，節目稱他為老黃。",
+    "aliases": [
+      "黃仁勳"
+    ],
+    "possible": [
+      "黃元勳"
+    ]
   },
   "Roadmap": {
     "group": "AI 與半導體名詞",
@@ -128,6 +162,9 @@
     "related": [
       "NVIDIA",
       "GPU"
+    ],
+    "aliases": [
+      "road map"
     ]
   },
   "GPU": {
@@ -142,12 +179,18 @@
   "Compute": {
     "group": "AI 與半導體名詞",
     "title": "Compute｜算力",
-    "description": "處理運算工作的能力。"
+    "description": "處理運算工作的能力。",
+    "aliases": [
+      "算力"
+    ]
   },
   "Data Center": {
     "group": "AI 與半導體名詞",
     "title": "Data Center｜資料中心",
-    "description": "集中放置伺服器並提供供電、散熱與網路的場所。"
+    "description": "集中放置伺服器並提供供電、散熱與網路的場所。",
+    "aliases": [
+      "資料中心"
+    ]
   },
   "AI Infrastructure": {
     "group": "AI 與半導體名詞",
@@ -180,6 +223,9 @@
       "NeoCloud",
       "Payback Period",
       "Cash Flow"
+    ],
+    "aliases": [
+      "算力租賃"
     ]
   },
   "BIS": {
@@ -246,12 +292,18 @@
   "Filter": {
     "group": "股票與財務名詞",
     "title": "Filter｜篩選條件",
-    "description": "例如排除獲利過度依賴漲價的公司。"
+    "description": "例如排除獲利過度依賴漲價的公司。",
+    "possible": [
+      "felter"
+    ]
   },
   "Valuation": {
     "group": "股票與財務名詞",
     "title": "Valuation｜估值",
-    "description": "估算一家公司或股票的價值。"
+    "description": "估算一家公司或股票的價值。",
+    "possible": [
+      "variation"
+    ]
   },
   "Fundamentals": {
     "group": "股票與財務名詞",
@@ -300,17 +352,26 @@
     "related": [
       "風控",
       "部位"
+    ],
+    "aliases": [
+      "槓桿"
     ]
   },
   "Index": {
     "group": "股票與財務名詞",
     "title": "Index｜指數",
-    "description": "按規則彙整一組股票的表現。"
+    "description": "按規則彙整一組股票的表現。",
+    "aliases": [
+      "指數"
+    ]
   },
   "Qualitative Analysis": {
     "group": "股票與財務名詞",
     "title": "Qualitative Analysis｜質性分析",
-    "description": "從管理能力、產品與產業變化評估公司。"
+    "description": "從管理能力、產品與產業變化評估公司。",
+    "aliases": [
+      "質性"
+    ]
   },
   "Quantitative Analysis": {
     "group": "股票與財務名詞",
@@ -384,7 +445,10 @@
   "市場修正": {
     "group": "主委常用股市用語",
     "title": "市場修正",
-    "description": "行情從先前高點回落。"
+    "description": "行情從先前高點回落。",
+    "aliases": [
+      "修正"
+    ]
   },
   "NeoCloud": {
     "title": "NeoCloud",
@@ -395,6 +459,9 @@
       "GPU Rental",
       "Payback Period",
       "Cash Flow"
+    ],
+    "aliases": [
+      "Neo Cloud"
     ]
   },
   "DRAM": {
@@ -440,6 +507,201 @@
     "related": [
       "Cloudflare",
       "資安"
+    ],
+    "possible": [
+      "CroudStrike"
     ]
+  },
+  "Recovery": {
+    "group": "投資與產業用語",
+    "title": "Recovery｜市場回升",
+    "description": "價格在下跌後逐漸恢復，未必已回到前高。",
+    "company": false
+  },
+  "Role Model": {
+    "group": "投資與產業用語",
+    "title": "Role Model｜學習對象",
+    "description": "選擇一位可以觀察並學習其行為與決策的人。",
+    "company": false
+  },
+  "Checkpoint": {
+    "group": "投資與產業用語",
+    "title": "Checkpoint｜檢查點",
+    "description": "用來回顧進度、調整行動的階段目標。",
+    "company": false
+  },
+  "VIX": {
+    "group": "投資與產業用語",
+    "title": "VIX｜波動率指數",
+    "description": "由標普 500 指數選擇權報價推算未來約 30 天的預期波動率，不能直接判斷漲跌。",
+    "company": false
+  },
+  "斷頭": {
+    "group": "投資與產業用語",
+    "title": "斷頭｜強制平倉",
+    "description": "擔保品不足且未能及時補足時，持倉可能被迫賣出。",
+    "company": false
+  },
+  "FOMO": {
+    "group": "投資與產業用語",
+    "title": "FOMO｜害怕錯過",
+    "description": "怕晚一步就買不到，因而願意付出較高價格。",
+    "company": false
+  },
+  "Value Add": {
+    "group": "投資與產業用語",
+    "title": "Value Add｜附加價值",
+    "description": "產品升級帶給客戶額外的效能、節能或其他好處。",
+    "company": false
+  },
+  "Bottleneck Trading": {
+    "group": "投資與產業用語",
+    "title": "Bottleneck Trading｜供應瓶頸交易",
+    "description": "尋找關鍵零件短缺時可能受惠的廠商。市場若早有預期，獲利成長也可能已反映在股價。",
+    "company": false
+  },
+  "LTV": {
+    "group": "投資與產業用語",
+    "title": "LTV｜貸款成數",
+    "description": "借款金額除以擔保資產價值。資產跌價時，這個比率會上升。",
+    "company": false
+  },
+  "Collateral": {
+    "group": "投資與產業用語",
+    "title": "Collateral｜擔保品",
+    "description": "借款時用作還款保障的資產。",
+    "company": false
+  },
+  "Buyback": {
+    "group": "投資與產業用語",
+    "title": "Buyback｜股份回購",
+    "description": "公司買回自身發行的股份。",
+    "company": false
+  },
+  "Rumor": {
+    "group": "投資與產業用語",
+    "title": "Rumor｜未證實消息",
+    "description": "市場流傳但仍待查證的說法。",
+    "company": false
+  },
+  "ASIC": {
+    "group": "投資與產業用語",
+    "title": "ASIC｜特殊應用積體電路",
+    "description": "針對特定用途設計的晶片。",
+    "company": false
+  },
+  "CCL": {
+    "group": "投資與產業用語",
+    "title": "CCL｜銅箔基板",
+    "description": "製作印刷電路板的基礎材料。",
+    "company": false
+  },
+  "SI": {
+    "group": "投資與產業用語",
+    "title": "SI｜系統整合商",
+    "description": "為客戶整合軟硬體和服務的業者。",
+    "company": false
+  },
+  "Market Cap": {
+    "group": "投資與產業用語",
+    "title": "Market Cap｜市值",
+    "description": "股價乘以發行在外股數。",
+    "company": false
+  },
+  "Exposure": {
+    "group": "投資與產業用語",
+    "title": "Exposure｜曝險",
+    "description": "某個客戶、地區或事件可能影響的業務規模。",
+    "company": false
+  },
+  "Bear Case": {
+    "group": "投資與產業用語",
+    "title": "Bear Case｜悲觀情境",
+    "description": "用較不利的假設推估可能結果。",
+    "company": false
+  },
+  "Benchmark": {
+    "group": "投資與產業用語",
+    "title": "Benchmark｜比較基準",
+    "description": "用來衡量相對表現的參照對象。",
+    "company": false
+  },
+  "Hearsay": {
+    "group": "投資與產業用語",
+    "title": "Hearsay｜轉述消息",
+    "description": "從他人聽來、尚未親自查證的資訊。",
+    "company": false
+  },
+  "Codename": {
+    "group": "投資與產業用語",
+    "title": "Codename｜代號",
+    "description": "公開名稱確定前用於辨識專案的名稱。",
+    "company": false
+  },
+  "記憶體": {
+    "group": "投資與產業用語",
+    "title": "記憶體",
+    "description": "儲存資料的元件，包含 DRAM、NAND 等不同類型。",
+    "company": false
+  },
+  "光通": {
+    "group": "投資與產業用語",
+    "title": "光通｜光通訊",
+    "description": "以光訊號傳送資料的通訊技術。",
+    "company": false
+  },
+  "先進散熱": {
+    "group": "投資與產業用語",
+    "title": "先進散熱｜散熱技術",
+    "description": "用液冷等方式移除高功耗晶片產生的熱。",
+    "company": false
+  },
+  "本夢比": {
+    "group": "投資與產業用語",
+    "title": "本夢比｜市場俗稱",
+    "description": "用來形容估值高度仰賴未來成長想像，沒有固定公式。",
+    "company": false
+  },
+  "SpaceX": {
+    "group": "公司",
+    "title": "SpaceX",
+    "description": "航太與衛星通訊公司。",
+    "company": true
+  },
+  "Tesla": {
+    "group": "公司",
+    "title": "Tesla｜特斯拉",
+    "description": "電動車、儲能及機器人相關企業。",
+    "company": true,
+    "aliases": [
+      "特斯拉"
+    ]
+  },
+  "Arm": {
+    "group": "公司",
+    "title": "Arm",
+    "description": "提供處理器架構與晶片設計授權。",
+    "company": true
+  },
+  "SoftBank": {
+    "group": "公司",
+    "title": "SoftBank｜軟銀集團",
+    "description": "從事科技投資的企業集團。",
+    "company": true,
+    "aliases": [
+      "軟銀"
+    ]
+  },
+  "Moonshot": {
+    "group": "公司",
+    "title": "Moonshot｜Moonshot AI",
+    "description": "開發大型語言模型及 Kimi 服務。",
+    "company": true
+  },
+  "OpenAI": {
+    "group": "公司",
+    "title": "OpenAI",
+    "description": "開發人工智慧模型與應用服務。",
+    "company": true
   }
 }

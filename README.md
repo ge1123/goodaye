@@ -4,12 +4,15 @@
 
 非官方節目摘要。使用 Node.js 24，執行 npm ci 和 npm run dev。執行 npm run build 產生 dist。GitHub Pages 的 Source 設為 GitHub Actions，推送 main 即會部署。
 
-新增集數請複製 content/202611/ep717.md 到對應年月，更新檔名、日期、集數、標題、摘要與內文。重新啟動開發伺服器或重新建置以更新索引。
+## 閱讀
 
-## 逐字稿節錄及字卡
+按章節跳轉。點左側綠點或細線查看整組解說，時間標籤只用來定位。點畫線詞彙可查字卡、返回上一張或跳到本集其他出現位置。手機從抽屜上方下滑或按關閉鍵退出。
 
-在文章 YAML 的 clips 清單填入 time（引號包住的分秒）及 quote（原文）。建置時依分秒排序。importance 可用 core、normal、secondary。若要標示詞彙，mark 填原文中完全相同的字串，keys 第一個鍵對應該詞，後續鍵為相關詞。terms 可限制本集字典範圍，預設使用全部。
+## 新增集數
 
-在同筆資料填入 meaning 即會顯示預設收合的段落解說。title、flow、question 分別是解說標題、因果及觀察問題。detail 從 1 開始，對應「逐字稿節錄」下的三級標題，0 代表沒有附加案例。保留「提及的產業與標的」及「專有名詞索引」章名以顯示共用字卡。
+將 content/202611/ep717 的三份檔案複製至對應年月，調整集數及內容。
 
-點綠色時間標籤可分別展開或收合多段解說，灰色時間沒有解說。點畫線文字或詞卡可查閱相關詞並返回，Esc、點背景或關閉鈕退出。手機也能從頂部握把向下滑。
+- .md 保存文章與 YAML 欄位。完整逐字稿下的三級標題依序編為從 1 起的案例，透過 detail 引用。
+- .transcript.json 每段用 time 和 text，章節起點附上 chapter 陣列，依序填原章節時間、名稱。
+- .explanations.json 每組用 start 及 end 指定首尾段落時間，notes 放解說陣列。detail 為 0 代表無案例。keys 引用 content/cards.json 的鍵。無解說則用空陣列。
+- 執行 npm run build 或重新啟動 npm run dev 更新索引。推送 main 後自動部署。

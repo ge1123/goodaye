@@ -22,11 +22,31 @@ const groups = computed(() => [
       .map((k) => cards[k].group),
   ),
 ]);
-const expanded = ref<Record<number, boolean>>({});
+const selected = ref<Episode["blocks"][number]>();
+const rangeDialog = ref<HTMLDialogElement>();
+const uncertain = ref("");
+function explain(block: Episode["blocks"][number]) {
+  selected.value = block;
+  nextTick(() => {
+    rangeDialog.value!.showModal();
+    rangeDialog.value!.scrollTop = 0;
+  });
+}
+function jump(time: string) {
+  modal.value?.close();
+  rangeDialog.value?.close();
+  nextTick(() => document.getElementById("at-" + time)?.scrollIntoView());
+}
+const positions = computed(() =>
+  props.episode.blocks
+    .flatMap((b) => b.rows)
+    .filter((row) => row.parts.some((p) => p.key === history.value.at(-1))),
+);
 const modal = ref<HTMLDialogElement>(),
   history = ref<string[]>([]);
 const card = computed(() => cards[history.value.at(-1) ?? ""]);
-async function show(item?: string) {
+async function show(item?: string, possible = "") {
+  if (!history.value.length) uncertain.value = possible;
   if (item) history.value.push(item);
   else history.value.pop();
   await nextTick();
@@ -45,107 +65,58 @@ function swipe(e: TouchEvent) {
     <section v-for="(name, i) in episode.toc" :key="name">
       <h2 :id="'section' + i">{{ name }}</h2>
       <div v-html="episode.sections[i]"></div>
-      <template v-if="name === '逐字稿節錄'">
-        <template v-if="episode.transcript">
-          <a
-            class="full-text"
-            :href="episode.transcript"
-            target="_blank"
-            rel="noopener"
-            >閱讀整集逐字稿 ↗</a
+      <template v-if="name === '完整逐字稿'">
+        <small>點綠點或細線查看整組解說，點畫線詞彙查字卡。</small>
+        <div class="chapters">
+          <button
+            v-for="ch in episode.chapters"
+            :key="ch.target"
+            @click="jump(ch.target)"
           >
-          <details class="guide" v-if="episode.guide.length">
-            <summary>
-              全集時間導覽 · AI 摘要（{{ episode.guide.length }} 段）
-            </summary>
-            <small
-              >點時間開啟站外原文。若瀏覽器未定位，請在來源頁搜尋該時間。</small
-            >
-            <p v-for="row in episode.guide" :key="row.time">
-              <a
-                :href="
-                  episode.transcript +
-                  '#:~:text=' +
-                  encodeURIComponent(row.time.replace(/^0/, ''))
-                "
-                target="_blank"
-                rel="noopener"
-                >{{ row.time }}</a
-              ><span>{{ row.text }}</span>
-            </p>
-          </details>
-        </template>
-        <small class="hint">點擊時間查看解說，點擊畫線詞彙查看字卡。</small>
-        <div
-          v-for="(c, index) in episode.clips"
-          :key="index"
-          class="passage"
-          :class="c.importance"
-        >
-          <p>
-            <button
-              v-if="c.meaning"
-              class="stamp"
-              type="button"
-              :aria-expanded="!!expanded[index]"
-              :aria-controls="'note-' + index"
-              :aria-label="
-                c.time + (expanded[index] ? ' 收合解說' : ' 展開解說')
-              "
-              @click="expanded[index] = !expanded[index]"
-            >
-              {{ c.time }}</button><span v-else class="stamp passive">{{
-              c.time
-            }}</span
-            ><span class="verbatim"
-              ><template v-if="c.mark"
-                >{{ c.quote.slice(0, c.quote.indexOf(c.mark))
-                }}<button
-                  type="button"
-                  class="inlineTerm"
-                  aria-haspopup="dialog"
-                  @click="show(c.keys[0])"
-                >
-                  {{ c.mark }}</button
-                >{{
-                  c.quote.slice(c.quote.indexOf(c.mark) + c.mark.length)
-                }}</template
-              ><template v-else>{{ c.quote }}</template></span
-            >
-          </p>
-          <div
-            v-if="c.meaning"
-            v-show="expanded[index]"
-            class="note"
-            :id="'note-' + index"
-          >
-            <small>💡 AI 解說</small>
-            <div class="explanation">
-              <h3 v-if="c.title">{{ c.title }}</h3>
-              <p>{{ c.meaning }}</p>
-              <template v-if="c.flow.length"
-                ><h4>可能的影響</h4>
-                <p>{{ c.flow.join(" → ") }}</p></template
-              >
-              <div v-if="c.detail" v-html="episode.details[c.detail - 1]"></div>
-              <template v-if="c.question"
-                ><h4>可以觀察什麼？</h4>
-                <p>{{ c.question }}</p></template
-              >
-              <div v-if="c.keys.length" class="chips">
-                <button
-                  v-for="k in c.keys"
-                  :key="k"
-                  :class="cards[k].company ? 'company' : 'term'"
-                  aria-haspopup="dialog"
-                  @click="show(k)"
-                >
-                  {{ cards[k].title }}
-                </button>
-              </div>
-            </div>
-          </div>
+            {{ ch.time }} {{ ch.title }}
+          </button>
         </div>
+        <template v-for="block in episode.blocks" :key="block.start">
+          <h3 v-if="block.chapter.length" class="chapter">
+            <span>{{ block.chapter[0] }}</span> {{ block.chapter[1] }}
+          </h3>
+          <div class="range" :class="{ annotated: block.notes.length }">
+            <button
+              v-if="block.notes.length"
+              class="rail"
+              aria-haspopup="dialog"
+              :aria-label="
+                '查看 ' + block.start + ' 至 ' + block.end + ' 的解說'
+              "
+              @click="explain(block)"
+            ></button>
+            <p
+              v-for="row in block.rows"
+              :key="row.time"
+              :id="'at-' + row.time"
+              class="passage"
+            >
+              <span class="stamp">{{ row.time }}</span
+              ><span class="verbatim"
+                ><template v-for="(part, i) in row.parts" :key="i"
+                  ><button
+                    v-if="part.key"
+                    type="button"
+                    aria-haspopup="dialog"
+                    :class="
+                      cards[part.key].company
+                        ? 'inlineTerm company'
+                        : 'inlineTerm'
+                    "
+                    @click="show(part.key, part.uncertain ? part.text : '')"
+                  >
+                    {{ part.text }}</button
+                  ><template v-else>{{ part.text }}</template></template
+                ></span
+              >
+            </p>
+          </div>
+        </template>
       </template>
       <div v-if="name === '提及的產業與標的'" class="chips">
         <button
@@ -177,6 +148,52 @@ function swipe(e: TouchEvent) {
     </section>
   </article>
   <dialog
+    ref="rangeDialog"
+    class="rangeDialog"
+    aria-labelledby="rangeHeading"
+    @click.self="rangeDialog?.close()"
+    @close="selected = undefined"
+  >
+    <div v-if="selected" class="sheet">
+      <div
+        class="bar"
+        @touchstart="y = $event.touches[0].clientY"
+        @touchend="
+          if ($event.changedTouches[0].clientY - y > 65) rangeDialog?.close();
+        "
+      >
+        <strong id="rangeHeading"
+          >AI 解說　{{ selected.start }} – {{ selected.end }}</strong
+        ><button aria-label="關閉解說" @click="rangeDialog?.close()">✕</button>
+      </div>
+      <div class="body">
+        <div class="explanation" v-for="c in selected.notes" :key="c.title">
+          <h3>{{ c.title }}</h3>
+          <p>{{ c.meaning }}</p>
+          <template v-if="c.flow.length"
+            ><h4>可能的影響</h4>
+            <p>{{ c.flow.join(" → ") }}</p></template
+          >
+          <div v-if="c.detail" v-html="episode.details[c.detail - 1]"></div>
+          <template v-if="c.question"
+            ><h4>可以觀察什麼？</h4>
+            <p>{{ c.question }}</p></template
+          >
+          <div class="chips">
+            <button
+              v-for="k in c.keys"
+              :key="k"
+              :class="cards[k].company ? 'company' : 'term'"
+              @click="show(k)"
+            >
+              {{ cards[k].title }}
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </dialog>
+  <dialog
     ref="modal"
     aria-labelledby="cardheading"
     @close="history = []"
@@ -198,7 +215,23 @@ function swipe(e: TouchEvent) {
         </h2>
         <template v-if="card">
           <small>{{ card.company ? "公司業務與本集脈絡" : card.group }}</small>
+          <p v-if="uncertain && history.length === 1">
+            原文「{{ uncertain }}」可能是語音辨識誤差，此對應為推測。
+          </p>
           <p>{{ card.description }}</p>
+          <template v-if="positions.length"
+            ><h3>本集出現位置</h3>
+            <div class="chips">
+              <button
+                v-for="r in positions"
+                :key="r.time"
+                class="term"
+                @click="jump(r.time)"
+              >
+                {{ r.time }}
+              </button>
+            </div></template
+          >
           <template v-if="card.example"
             ><h3>舉例</h3>
             <p>{{ card.example }}</p></template
