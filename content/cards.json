@@ -318,7 +318,11 @@
   "Operating Leverage": {
     "group": "股票與財務名詞",
     "title": "Operating Leverage｜營運槓桿",
-    "description": "固定成本讓營業利益對營收變動更敏感。"
+    "description": "固定成本讓營業利益對營收變動更敏感。",
+    "aliases": [
+      "營運上的槓桿",
+      "營運槓桿"
+    ]
   },
   "ROI": {
     "group": "股票與財務名詞",
@@ -894,6 +898,10 @@
     "ticker": "TSM",
     "related": [
       "Wafer"
+    ],
+    "aliases": [
+      "TSMC",
+      "TSM"
     ]
   },
   "Lumentum": {
@@ -1035,6 +1043,132 @@
     ],
     "related": [
       "Meta"
+    ]
+  },
+  "回撤": {
+    "group": "投資與產業用語",
+    "title": "回撤｜Drawdown",
+    "description": "從先前高點到後來較低位置的跌幅。從 100 降到 70，回撤為 30%。",
+    "related": [
+      "風控",
+      "部位"
+    ],
+    "aliases": []
+  },
+  "IC設計": {
+    "group": "投資與產業用語",
+    "title": "IC 設計｜積體電路設計",
+    "description": "把功能需求轉為電路和可供製造的實體布局，並檢查功能、時序與製程規則。",
+    "related": [
+      "Tape Out",
+      "Foundry"
+    ],
+    "aliases": [
+      "IC Design",
+      "小IC"
+    ]
+  },
+  "Tape Out": {
+    "group": "投資與產業用語",
+    "title": "Tape Out｜設計定案交付製造",
+    "description": "把定案的晶片布局資料交給晶圓廠，後續還有製造、樣品測試與驗證。",
+    "related": [
+      "IC設計",
+      "Wafer"
+    ],
+    "aliases": []
+  },
+  "Foundry": {
+    "group": "投資與產業用語",
+    "title": "Foundry｜晶圓代工廠",
+    "description": "依客戶設計與選定製程，在晶圓上製造晶片的廠商。",
+    "related": [
+      "台積電",
+      "Wafer"
+    ],
+    "aliases": [
+      "晶圓代工"
+    ]
+  },
+  "地端部署": {
+    "group": "投資與產業用語",
+    "title": "地端部署",
+    "description": "在企業自己的設備或機房執行軟體。模型能否修改與散布，另由授權條件決定。",
+    "related": [
+      "Data Center"
+    ],
+    "aliases": [
+      "地端的伺服器"
+    ]
+  },
+  "NCNT": {
+    "group": "投資與產業用語",
+    "title": "NCNT｜Non-China, Non-Taiwan",
+    "description": "本集用來指部分客戶希望在中國與台灣以外安排生產，以分散供應地區風險。",
+    "related": [
+      "Supply Chain"
+    ],
+    "aliases": []
+  },
+  "假突破": {
+    "group": "投資與產業用語",
+    "title": "假突破",
+    "description": "價格一度越過觀察中的關卡，隨後又退回原區間。判定結果取決於選定的關卡和觀察時間。",
+    "related": [
+      "動能"
+    ],
+    "aliases": []
+  },
+  "AUM": {
+    "group": "投資與產業用語",
+    "title": "AUM｜管理資產規模",
+    "description": "某一時點受管理的資產總額。新增資金與資產漲價都可能使規模增加。",
+    "related": [
+      "Benchmark"
+    ],
+    "aliases": []
+  },
+  "Model X": {
+    "group": "投資與產業用語",
+    "title": "Model X",
+    "description": "Tesla 的電動休旅車。主委用自己的停車經驗，說明車身大小如何影響日常使用。",
+    "related": [
+      "Tesla"
+    ]
+  },
+  "Closed Model": {
+    "group": "投資與產業用語",
+    "title": "Closed Model｜封閉模型",
+    "description": "供應商未公開完整模型權重，使用者通常透過指定服務使用。能否在客戶自己的機房運作，另看供應商提供的方案。",
+    "related": [
+      "地端部署"
+    ],
+    "possible": [
+      "Close Model"
+    ]
+  },
+  "開放權重模型": {
+    "group": "投資與產業用語",
+    "title": "開放權重模型",
+    "description": "可依授權取得訓練後的模型權重。訓練資料與程式碼不一定一併公開，商用及再散布也可能有限制。",
+    "related": [
+      "Closed Model",
+      "地端部署"
+    ],
+    "possible": [
+      "open way model"
+    ]
+  },
+  "訂單外溢": {
+    "group": "供應鏈名詞",
+    "title": "訂單外溢",
+    "description": "原供應商無法承接全部需求，部分工作轉向其他供應商。此處的 push out 指把工作轉出去，與延後交貨的用法不同。",
+    "related": [
+      "Push Out",
+      "IC設計"
+    ],
+    "aliases": [
+      "push out到可能其他的公司去做"
     ]
   }
 }
