@@ -353,6 +353,10 @@ article ul {
   margin: 1.35em 0;
 }
 .passage {
+  display: grid;
+  grid-template-columns: clamp(3.5rem, 4em, 76px) minmax(0, 1fr);
+  column-gap: clamp(8px, 1vw, 16px);
+  align-items: start;
   line-height: 1.95;
   scroll-margin-top: 110px;
 }
@@ -407,10 +411,6 @@ article ul {
   padding-top: 1em;
   border-top: 1px solid var(--line);
 }
-.chapter span {
-  color: var(--green);
-  font-size: 0.84em;
-}
 .chapters {
   display: flex;
   flex-wrap: wrap;
@@ -459,14 +459,34 @@ article ul {
   border-radius: 0.36em;
   white-space: nowrap;
   font:
-    0.8em ui-monospace,
+    clamp(13px, 0.8em, 16px) ui-monospace,
     monospace;
   font-weight: 650;
-  margin-right: 0.65em;
+  text-align: center;
+  line-height: 1.4;
+  margin-top: 0.34em;
   font-variant-numeric: tabular-nums;
 }
 .verbatim {
   white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 600px) {
+  .passage {
+    grid-template-columns: 54px minmax(0, 1fr);
+  }
+  .stamp {
+    font-size: 13px;
+    margin-top: calc(0.975rem - 0.88em);
+    padding-inline: 0;
+  }
+  .range {
+    padding-left: 22px;
+  }
+  .rail {
+    left: -14px;
+    width: 36px;
+  }
 }
 .chips {
   margin-top: 0.85em;

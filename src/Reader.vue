@@ -73,12 +73,12 @@ function swipe(e: TouchEvent) {
             :key="ch.target"
             @click="jump(ch.target)"
           >
-            {{ ch.time }} {{ ch.title }}
+            {{ ch.title }}
           </button>
         </div>
         <template v-for="block in episode.blocks" :key="block.start">
           <h3 v-if="block.chapter.length" class="chapter">
-            <span>{{ block.chapter[0] }}</span> {{ block.chapter[1] }}
+            {{ block.chapter[1] }}
           </h3>
           <div class="range" :class="{ annotated: block.notes.length }">
             <button
