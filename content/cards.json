@@ -580,6 +580,7 @@
   "Buyback": {
     "group": "投資與產業用語",
     "title": "Buyback｜股份回購",
+    "aliases": ["buy back"],
     "description": "公司買回自身發行的股份。",
     "company": false
   },
@@ -1978,5 +1979,34 @@
     "title": "YTD｜年初至今",
     "description": "從本年年初算到指定日期的累計表現。比較兩個組合的報酬時，要對齊截止日，並確認是否都計入配息。",
     "related": ["Benchmark", "回撤"]
+  },
+  "Earnings Call": {
+    "group": "股票與財務名詞",
+    "title": "Earnings Call｜財報電話會議",
+    "description": "公司公布財報後，由管理層說明營運結果並回答提問。已結算的數字和對未來的預估要分開看。",
+    "related": ["Guidance", "年報"]
+  },
+  "Intel單位": {
+    "group": "投資與產業用語",
+    "title": "Intel單位｜可能指情報團隊",
+    "description": "EP715 此處談到蒐集市場預估，intel 可能是 intelligence 的簡稱。原文未交代具體機構。"
+  },
+  "循環融資": {
+    "group": "股票與財務名詞",
+    "title": "循環融資",
+    "description": "節目用來形容供應商出資支持客戶，客戶再向供應商採購的安排。若要了解訂單能否延續，可以追查客戶還有哪些資金來源。",
+    "related": ["Cash Flow", "Leverage"]
+  },
+  "TAM": {
+    "group": "投資與產業用語",
+    "title": "TAM｜總體可服務市場",
+    "description": "Total Addressable Market，指在指定範圍與期間內，若滿足所有潛在需求所能產生的銷售總額。單一公司實際能取得的營收還受競爭和產能限制。",
+    "related": ["ASP"]
+  },
+  "年報": {
+    "group": "股票與財務名詞",
+    "title": "年報",
+    "description": "公司按年度整理的營運與財務資料。讀產品組合時，可以對照風險說明，看看哪些收入容易同時受到同一事件影響。",
+    "related": ["Qualitative Analysis", "Quantitative Analysis"]
   }
 }
