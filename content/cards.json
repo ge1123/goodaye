@@ -2074,5 +2074,43 @@
     "description": "各項資產漲跌不一，實際比重會逐漸偏離目標。透過買賣或調整新增資金的分配，讓比重回到原先設定的範圍。",
     "aliases": ["rebalance"],
     "related": ["部位", "Exposure"]
+  },
+  "價值投資": {
+    "group": "投資與產業用語",
+    "title": "價值投資",
+    "description": "先估算企業的資產、獲利或未來現金流值多少，再與市價比較。估值會隨經營狀況和假設改變。",
+    "related": ["Valuation", "價值陷阱", "煙屁股"]
+  },
+  "煙屁股": {
+    "group": "投資與產業用語",
+    "title": "煙屁股投資法",
+    "description": "巴菲特用撿起還能抽一口的煙屁股，比喻以極低價格買下經營欠佳的企業。若等得太久，持續虧損可能耗掉原先的折價。",
+    "related": ["價值投資", "價值陷阱"]
+  },
+  "補漲": {
+    "group": "投資與產業用語",
+    "title": "補漲",
+    "description": "大盤或同類股票先上漲，原先落後的股票隨後跟漲。漲幅落後本身無法保證價差會縮小。",
+    "related": ["相對強弱", "動能"]
+  },
+  "Training": {
+    "group": "AI 與半導體名詞",
+    "title": "Training｜模型訓練",
+    "description": "用訓練資料反覆調整模型參數，讓模型學會辨識規律或生成內容。",
+    "related": ["Inference", "Compute"]
+  },
+  "Inference": {
+    "group": "AI 與半導體名詞",
+    "title": "Inference｜模型推論",
+    "description": "讓訓練好的模型處理輸入並產生結果，例如根據一段文字生成影片。",
+    "related": ["Training", "GPU"]
+  },
+  "太陽誘電": {
+    "group": "公司",
+    "title": "太陽誘電｜TAIYO YUDEN",
+    "description": "日本電子零組件製造商，產品包括積層陶瓷電容與電感。",
+    "company": true,
+    "ticker": "東證 6976",
+    "related": ["MLCC", "長短料"]
   }
 }
