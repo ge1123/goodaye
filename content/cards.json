@@ -1054,7 +1054,9 @@
       "風控",
       "部位"
     ],
-    "aliases": []
+    "aliases": [
+      "Draw Down"
+    ]
   },
   "IC設計": {
     "group": "投資與產業用語",
@@ -1213,7 +1215,8 @@
       "光模組"
     ],
     "possible": [
-      "BRACOM"
+      "BRACOM",
+      "Blockdown"
     ]
   },
   "Marvell": {
@@ -1225,6 +1228,10 @@
     "related": [
       "DSP",
       "TIA"
+    ],
+    "possible": [
+      "馬表",
+      "Mavrel"
     ]
   },
   "MaxLinear": {
@@ -1393,5 +1400,86 @@
       "NeoCloud",
       "CoreWeave"
     ]
+  },
+  "Run Rate": {
+    "group": "投資與產業用語",
+    "title": "Run Rate｜年化營收",
+    "description": "把近期的營收速度換算成一年。用單月營收乘以 12，等於假設每個月都維持同樣水準。旺季或一次性訂單會影響推算。",
+    "related": [
+      "OpenAI"
+    ],
+    "aliases": [
+      "年化營收"
+    ]
+  },
+  "NPO": {
+    "group": "投資與產業用語",
+    "title": "NPO｜近封裝光學",
+    "description": "把光引擎放在運算或交換晶片的封裝旁，縮短電訊號在板上要走的距離。",
+    "related": [
+      "CPO",
+      "光模組"
+    ]
+  },
+  "CPO": {
+    "group": "投資與產業用語",
+    "title": "CPO｜共同封裝光學",
+    "description": "將光引擎與運算或交換晶片整合在同一封裝內。設計時也得一起考慮散熱和測試。",
+    "related": [
+      "NPO",
+      "光通"
+    ]
+  },
+  "TFLN": {
+    "group": "投資與產業用語",
+    "title": "TFLN｜薄膜鈮酸鋰",
+    "description": "可用於光調變器的材料。施加電場能改變折射率，讓電訊號攜帶的資料寫入光訊號。",
+    "related": [
+      "光模組",
+      "聯電"
+    ]
+  },
+  "BMC": {
+    "group": "投資與產業用語",
+    "title": "BMC｜基板管理控制器",
+    "description": "伺服器上負責監控與遠端管理的控制器。即使主機作業系統無法啟動，管理員仍可能透過它讀取硬體狀態。",
+    "related": [
+      "新唐",
+      "信驊"
+    ],
+    "aliases": [
+      "伺服器管理晶片"
+    ]
+  },
+  "聯電": {
+    "group": "公司",
+    "title": "聯電｜聯華電子",
+    "description": "提供晶圓代工服務，與 HyperLight 及子公司 Wavetek 合作生產薄膜鈮酸鋰光子晶片。",
+    "related": [
+      "Foundry",
+      "TFLN"
+    ],
+    "company": true,
+    "ticker": "2303"
+  },
+  "新唐": {
+    "group": "公司",
+    "title": "新唐科技",
+    "description": "產品包括微控制器與伺服器管理晶片。評估單一產品的成長時，還要看它占公司總營收的比重。",
+    "related": [
+      "BMC"
+    ],
+    "company": true,
+    "ticker": "4919"
+  },
+  "信驊": {
+    "group": "公司",
+    "title": "信驊科技｜ASPEED",
+    "description": "設計伺服器管理晶片，產品包括 AST2600。節目討論 BMC 時的「信華」可能指這家公司。",
+    "related": [
+      "BMC"
+    ],
+    "company": true,
+    "ticker": "5274"
   }
 }
