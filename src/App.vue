@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import Reader from "./Reader.vue";
 import { computed, ref, watchEffect } from "vue";
 import { useRoute } from "vue-router";
 import episodes from "./index.json";
@@ -22,7 +23,9 @@ watchEffect(() => {
 });
 function jump(i: number) {
   toc.value = false;
-  document.getElementById("section" + i)?.scrollIntoView();
+  requestAnimationFrame(() =>
+    document.getElementById("section" + i)?.scrollIntoView(),
+  );
 }
 function top() {
   window.scrollTo({ top: 0 });
@@ -109,7 +112,7 @@ function top() {
           {{ String(i + 1).padStart(2, "0") }}　{{ item }}
         </button>
       </aside>
-      <article v-html="current.html"></article>
+      <Reader :key="current.episode" :episode="current" />
       <button class="up" aria-label="返回頂端" @click="top">↑</button>
     </main>
     <main v-else-if="list.length && !route.params.id" class="archive">

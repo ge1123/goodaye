@@ -1,0 +1,445 @@
+{
+  "Supply Chain": {
+    "group": "供應鏈名詞",
+    "title": "Supply Chain｜供應鏈",
+    "description": "從原料到組裝、交貨的各個環節。"
+  },
+  "Component": {
+    "group": "供應鏈名詞",
+    "title": "Component｜零組件",
+    "description": "組成產品的個別零件。"
+  },
+  "Push Out": {
+    "group": "供應鏈名詞",
+    "title": "Push Out｜遞延",
+    "description": "客戶把原定交貨日往後移，訂單仍可能保留。",
+    "example": "原訂十二月到貨的機櫃改到明年三月，數量相同，供應商當季出貨卻減少。",
+    "related": [
+      "Pull In",
+      "Lead Time",
+      "ASP",
+      "Inventory"
+    ]
+  },
+  "Pull In": {
+    "group": "供應鏈名詞",
+    "title": "Pull In｜提前拉貨",
+    "description": "要求比原定日期更早交貨。",
+    "related": [
+      "Push Out",
+      "Lead Time",
+      "ASP",
+      "Inventory"
+    ]
+  },
+  "Lead Time": {
+    "group": "供應鏈名詞",
+    "title": "Lead Time｜交期",
+    "description": "下單到拿到貨要等多久。",
+    "example": "今天下單，八週後到貨，交期就是八週。",
+    "related": [
+      "Long",
+      "Short"
+    ]
+  },
+  "Long": {
+    "group": "供應鏈名詞",
+    "title": "Long｜長料",
+    "description": "相對需求而言，供應充裕的料件。",
+    "example": "倉庫有 120 件，客戶只要 80 件，剩餘庫存讓買方有議價空間。",
+    "related": [
+      "Short",
+      "Lead Time"
+    ]
+  },
+  "Short": {
+    "group": "供應鏈名詞",
+    "title": "Short｜短料",
+    "description": "供應量趕不上需求的料件。",
+    "example": "同一批貨只有 80 件，客戶卻需要 120 件。",
+    "related": [
+      "Long",
+      "Lead Time"
+    ]
+  },
+  "ASP": {
+    "group": "供應鏈名詞",
+    "title": "ASP｜平均售價",
+    "description": "銷售金額除以售出數量。",
+    "example": "10 件合計賣 1,200 元，平均每件 120 元。",
+    "related": [
+      "EPS",
+      "PE Ratio",
+      "Forward PE"
+    ]
+  },
+  "Spot Price": {
+    "group": "供應鏈名詞",
+    "title": "Spot Price｜現貨價",
+    "description": "近期可交貨的市場成交價。"
+  },
+  "Contract Price": {
+    "group": "供應鏈名詞",
+    "title": "Contract Price｜合約價",
+    "description": "雙方約定期間內適用的採購價格。"
+  },
+  "Pricing Power": {
+    "group": "供應鏈名詞",
+    "title": "Pricing Power｜定價權",
+    "description": "提高售價後仍能留住客戶的能力。"
+  },
+  "Bottleneck": {
+    "group": "供應鏈名詞",
+    "title": "Bottleneck｜瓶頸",
+    "description": "限制整體產出或出貨的環節。"
+  },
+  "Inventory": {
+    "group": "供應鏈名詞",
+    "title": "Inventory｜庫存",
+    "description": "手上的原料、半成品與成品。",
+    "related": [
+      "Push Out",
+      "Pull In",
+      "Lead Time",
+      "ASP"
+    ]
+  },
+  "NVIDIA": {
+    "group": "AI 與半導體名詞",
+    "title": "NVIDIA｜輝達",
+    "description": "設計 GPU 與 AI 運算平台的公司。節目討論產品迭代對光通訊及先進散熱需求的影響。",
+    "company": true,
+    "ticker": "NVDA",
+    "related": [
+      "Roadmap",
+      "GPU"
+    ]
+  },
+  "Jensen Huang": {
+    "group": "AI 與半導體名詞",
+    "title": "Jensen Huang｜黃仁勳",
+    "description": "輝達共同創辦人，節目稱他為老黃。"
+  },
+  "Roadmap": {
+    "group": "AI 與半導體名詞",
+    "title": "Roadmap｜技術路線圖",
+    "description": "未來要推出哪些產品、採用哪些技術與預定時間。",
+    "example": "若下一代機櫃提高耗電量，散熱規格也可能要跟著改。",
+    "related": [
+      "NVIDIA",
+      "GPU"
+    ]
+  },
+  "GPU": {
+    "group": "AI 與半導體名詞",
+    "title": "GPU｜圖形處理器",
+    "description": "能同時執行大量計算的晶片。",
+    "related": [
+      "NVIDIA",
+      "Roadmap"
+    ]
+  },
+  "Compute": {
+    "group": "AI 與半導體名詞",
+    "title": "Compute｜算力",
+    "description": "處理運算工作的能力。"
+  },
+  "Data Center": {
+    "group": "AI 與半導體名詞",
+    "title": "Data Center｜資料中心",
+    "description": "集中放置伺服器並提供供電、散熱與網路的場所。"
+  },
+  "AI Infrastructure": {
+    "group": "AI 與半導體名詞",
+    "title": "AI Infrastructure｜AI 基礎建設",
+    "description": "支援訓練與推論的晶片、機房、電力、網路等設施。"
+  },
+  "CAPEX": {
+    "group": "AI 與半導體名詞",
+    "title": "CAPEX｜資本支出",
+    "description": "購買設備或興建機房等長期資產的支出。"
+  },
+  "CSP": {
+    "group": "AI 與半導體名詞",
+    "title": "CSP｜雲端服務供應商",
+    "description": "提供雲端運算與儲存，例如 AWS 或 Azure。"
+  },
+  "xAI": {
+    "group": "AI 與半導體名詞",
+    "title": "xAI",
+    "description": "馬斯克創立、開發 Grok 的 AI 公司。節目以算力租金傳聞推演回收期變化，未確認全面降價。",
+    "company": true,
+    "ticker": ""
+  },
+  "GPU Rental": {
+    "group": "AI 與半導體名詞",
+    "title": "GPU Rental｜算力租賃",
+    "description": "按時數或合約向業者租用 GPU。",
+    "example": "同樣出租一千小時，租金下調兩成，收入就少兩成。",
+    "related": [
+      "NeoCloud",
+      "Payback Period",
+      "Cash Flow"
+    ]
+  },
+  "BIS": {
+    "group": "AI 與半導體名詞",
+    "title": "BIS｜美國商務部工業暨安全局",
+    "description": "負責出口管制等事務的機構。",
+    "example": "討論政策時，先確認管制對象、地區與生效日。"
+  },
+  "NAND": {
+    "group": "AI 與半導體名詞",
+    "title": "NAND｜快閃記憶體",
+    "description": "SSD 常見的儲存元件。",
+    "related": [
+      "DRAM",
+      "HBM"
+    ]
+  },
+  "HBM": {
+    "group": "AI 與半導體名詞",
+    "title": "HBM｜高頻寬記憶體",
+    "description": "能在短時間傳送大量資料給運算晶片。",
+    "related": [
+      "DRAM",
+      "NAND"
+    ]
+  },
+  "EPS": {
+    "group": "股票與財務名詞",
+    "title": "EPS｜每股盈餘",
+    "description": "普通股股東可分得的盈餘除以加權平均流通股數。",
+    "example": "假設盈餘 2 億元，平均有 1 億股，每股盈餘為 2 元。",
+    "related": [
+      "ASP",
+      "PE Ratio",
+      "Forward PE"
+    ]
+  },
+  "PE Ratio": {
+    "group": "股票與財務名詞",
+    "title": "PE Ratio｜本益比",
+    "description": "股價除以每股盈餘。",
+    "example": "股價 100 元、EPS 5 元，本益比為 20 倍。",
+    "related": [
+      "EPS",
+      "ASP",
+      "Forward PE"
+    ]
+  },
+  "Forward PE": {
+    "group": "股票與財務名詞",
+    "title": "Forward PE｜預估本益比",
+    "description": "用未來的預估 EPS 計算本益比。",
+    "related": [
+      "EPS",
+      "ASP",
+      "PE Ratio"
+    ]
+  },
+  "Model": {
+    "group": "股票與財務名詞",
+    "title": "Model｜財務模型",
+    "description": "用銷量、價格與成本等假設推估財務結果。"
+  },
+  "Filter": {
+    "group": "股票與財務名詞",
+    "title": "Filter｜篩選條件",
+    "description": "例如排除獲利過度依賴漲價的公司。"
+  },
+  "Valuation": {
+    "group": "股票與財務名詞",
+    "title": "Valuation｜估值",
+    "description": "估算一家公司或股票的價值。"
+  },
+  "Fundamentals": {
+    "group": "股票與財務名詞",
+    "title": "Fundamentals｜基本面",
+    "description": "營運、獲利、負債與競爭力等狀況。"
+  },
+  "Gross Margin": {
+    "group": "股票與財務名詞",
+    "title": "Gross Margin｜毛利率",
+    "description": "營收扣掉銷貨成本後占營收的比例。"
+  },
+  "Operating Leverage": {
+    "group": "股票與財務名詞",
+    "title": "Operating Leverage｜營運槓桿",
+    "description": "固定成本讓營業利益對營收變動更敏感。"
+  },
+  "ROI": {
+    "group": "股票與財務名詞",
+    "title": "ROI｜投資報酬率",
+    "description": "淨收益相對於投入成本的比例。"
+  },
+  "Payback Period": {
+    "group": "股票與財務名詞",
+    "title": "Payback Period｜回收期",
+    "description": "累計收回最初投入資金所需的時間。",
+    "related": [
+      "GPU Rental",
+      "NeoCloud",
+      "Cash Flow"
+    ]
+  },
+  "Cash Flow": {
+    "group": "股票與財務名詞",
+    "title": "Cash Flow｜現金流",
+    "description": "實際收到與付出的現金。",
+    "related": [
+      "GPU Rental",
+      "NeoCloud",
+      "Payback Period"
+    ]
+  },
+  "Leverage": {
+    "group": "股票與財務名詞",
+    "title": "Leverage｜財務槓桿",
+    "description": "借錢增加投入，也可能放大損失。",
+    "related": [
+      "風控",
+      "部位"
+    ]
+  },
+  "Index": {
+    "group": "股票與財務名詞",
+    "title": "Index｜指數",
+    "description": "按規則彙整一組股票的表現。"
+  },
+  "Qualitative Analysis": {
+    "group": "股票與財務名詞",
+    "title": "Qualitative Analysis｜質性分析",
+    "description": "從管理能力、產品與產業變化評估公司。"
+  },
+  "Quantitative Analysis": {
+    "group": "股票與財務名詞",
+    "title": "Quantitative Analysis｜量化分析",
+    "description": "用數據與統計方法檢驗看法。"
+  },
+  "漲價故事": {
+    "group": "主委常用股市用語",
+    "title": "漲價故事",
+    "description": "市場押注售價上升會帶動獲利。"
+  },
+  "故事滅失": {
+    "group": "主委常用股市用語",
+    "title": "故事滅失",
+    "description": "支撐原本預估的條件已經消失。"
+  },
+  "縮圈": {
+    "group": "主委常用股市用語",
+    "title": "縮圈",
+    "description": "集中研究少數熟悉的公司。"
+  },
+  "小作文": {
+    "group": "主委常用股市用語",
+    "title": "小作文",
+    "description": "流傳中、還沒充分查證的市場消息。"
+  },
+  "抄底": {
+    "group": "主委常用股市用語",
+    "title": "抄底",
+    "description": "嘗試在大跌後低價買進。"
+  },
+  "接刀": {
+    "group": "主委常用股市用語",
+    "title": "接刀",
+    "description": "價格還在快速下跌時進場。"
+  },
+  "風控": {
+    "group": "主委常用股市用語",
+    "title": "風控",
+    "description": "預先限制可能承受的損失。",
+    "example": "先決定單筆最多投入的金額，避免股價下跌時無限加碼。",
+    "related": [
+      "部位",
+      "Leverage"
+    ]
+  },
+  "部位": {
+    "group": "主委常用股市用語",
+    "title": "部位",
+    "description": "已持有的股數、金額或資產比重。",
+    "related": [
+      "風控",
+      "Leverage"
+    ]
+  },
+  "線型破壞": {
+    "group": "主委常用股市用語",
+    "title": "線型破壞",
+    "description": "價格跌破原先觀察的趨勢或支撐。"
+  },
+  "下修": {
+    "group": "主委常用股市用語",
+    "title": "下修",
+    "description": "調低對營收、盈餘或價格的估計。"
+  },
+  "設備股": {
+    "group": "主委常用股市用語",
+    "title": "設備股",
+    "description": "提供生產機台或製造設備的公司股票。"
+  },
+  "市場修正": {
+    "group": "主委常用股市用語",
+    "title": "市場修正",
+    "description": "行情從先前高點回落。"
+  },
+  "NeoCloud": {
+    "title": "NeoCloud",
+    "description": "專注出租 GPU 等 AI 運算資源的雲端業者。",
+    "group": "產業用語",
+    "example": "先買設備再按小時出租，租金與使用率都會影響回本時間。",
+    "related": [
+      "GPU Rental",
+      "Payback Period",
+      "Cash Flow"
+    ]
+  },
+  "DRAM": {
+    "title": "DRAM",
+    "description": "供處理器暫存工作資料的記憶體，斷電後不保留內容。",
+    "group": "產業用語",
+    "related": [
+      "NAND",
+      "HBM"
+    ]
+  },
+  "衛星": {
+    "title": "衛星",
+    "description": "通訊衛星與相關地面設備。終端用戶增加與零件廠接到訂單的時間可能不同。",
+    "group": "產業用語"
+  },
+  "資安": {
+    "title": "資安",
+    "description": "保護系統和資料的產品及服務，從防護軟體到系統整合都有。",
+    "group": "產業用語",
+    "related": [
+      "Cloudflare",
+      "CrowdStrike"
+    ]
+  },
+  "Cloudflare": {
+    "title": "Cloudflare",
+    "description": "提供網路安全與內容傳遞服務。主委用它討論全球資安市場與台股題材的差別。",
+    "group": "公司",
+    "company": true,
+    "ticker": "NET",
+    "related": [
+      "CrowdStrike",
+      "資安"
+    ]
+  },
+  "CrowdStrike": {
+    "title": "CrowdStrike",
+    "description": "提供端點防護等資安服務。節目拿它與其他美國資安廠商舉例，沒有指定台股對應標的。",
+    "group": "公司",
+    "company": true,
+    "ticker": "CRWD",
+    "related": [
+      "Cloudflare",
+      "資安"
+    ]
+  }
+}
