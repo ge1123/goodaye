@@ -1960,5 +1960,23 @@
       "Benchmark",
       "動能"
     ]
+  },
+  "OOC": {
+    "group": "投資與產業用語",
+    "title": "OOC｜Out of China",
+    "description": "本集指客戶把採購或生產安排到中國以外的地區。要看客戶指定哪些製程在哪裡完成，單看供應商總部所在地無法判斷。",
+    "aliases": ["Out of China"],
+    "related": ["Supply Chain"]
+  },
+  "券商分點": {
+    "group": "股票與財務名詞",
+    "title": "券商分點",
+    "description": "券商承接交易的營業據點。同一分點可有多位客戶下單，一位投資人也能透過不同分點交易。"
+  },
+  "YTD": {
+    "group": "股票與財務名詞",
+    "title": "YTD｜年初至今",
+    "description": "從本年年初算到指定日期的累計表現。比較兩個組合的報酬時，要對齊截止日，並確認是否都計入配息。",
+    "related": ["Benchmark", "回撤"]
   }
 }
