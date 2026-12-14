@@ -778,5 +778,41 @@
     "possible": [
       "CoreWave"
     ]
+  },
+  "ODM": {
+    "group": "供應鏈名詞",
+    "title": "ODM｜原廠委託設計製造",
+    "description": "受託廠商參與產品設計與製造。由誰採購高價零件，要另看合約。",
+    "related": [
+      "Buy and Sell",
+      "Consignment"
+    ]
+  },
+  "Buy and Sell": {
+    "group": "供應鏈名詞",
+    "title": "Buy and Sell｜買斷轉售",
+    "description": "本集指組裝廠自行購料，完成組裝後銷售整機。付款早於收款時，廠商需要先墊資。",
+    "related": [
+      "Consignment",
+      "Cash Flow"
+    ]
+  },
+  "Consignment": {
+    "group": "供應鏈名詞",
+    "title": "Consignment｜客供料",
+    "description": "本集指客戶備妥部分料件交給組裝廠加工。料件所有權、損耗責任與收費方式依契約而定。",
+    "related": [
+      "Buy and Sell",
+      "ODM"
+    ]
+  },
+  "IPC": {
+    "group": "供應鏈名詞",
+    "title": "IPC｜工業電腦",
+    "description": "用於工業或專用設備的電腦平台。本集談到用在網路安全設備的機種。",
+    "related": [
+      "資安",
+      "Component"
+    ]
   }
 }
