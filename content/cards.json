@@ -915,6 +915,9 @@
     "related": [
       "光通",
       "Coherent"
+    ],
+    "possible": [
+      "Lumenton"
     ]
   },
   "Coherent": {
@@ -1232,7 +1235,8 @@
     ],
     "possible": [
       "馬表",
-      "Mavrel"
+      "Mavrel",
+      "Marvel"
     ]
   },
   "MaxLinear": {
@@ -1807,6 +1811,45 @@
     "company": true,
     "related": [
       "資安"
+    ]
+  },
+  "Microsoft": {
+    "group": "公司",
+    "title": "Microsoft｜微軟",
+    "description": "提供軟體與雲端服務，旗下 Azure 讓客戶租用運算、儲存與網路資源。",
+    "company": true,
+    "ticker": "MSFT",
+    "related": [
+      "CSP",
+      "Data Center"
+    ]
+  },
+  "自由現金流": {
+    "group": "股票與財務名詞",
+    "title": "自由現金流｜Free Cash Flow",
+    "description": "常見算法是營業活動現金流量減去資本支出。各家公司可能採用不同調整項目，比較前要先核對定義與期間。",
+    "related": [
+      "Cash Flow",
+      "CAPEX"
+    ]
+  },
+  "Rerate": {
+    "group": "股票與財務名詞",
+    "title": "Rerate｜重新評價",
+    "description": "市場改變對公司成長或風險的看法，願意給同一份獲利的估值倍數也跟著改變。",
+    "related": [
+      "Valuation",
+      "PE Ratio"
+    ]
+  },
+  "長短料": {
+    "group": "供應鏈名詞",
+    "title": "長短料",
+    "description": "生產所需的零件中，有的已經備得太多，有的還不夠。缺件會限制組裝數量，先到的零件則占用倉儲空間和資金。",
+    "related": [
+      "Inventory",
+      "Lead Time",
+      "Bottleneck"
     ]
   }
 }
