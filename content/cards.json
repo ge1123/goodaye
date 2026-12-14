@@ -1851,5 +1851,54 @@
       "Lead Time",
       "Bottleneck"
     ]
+  },
+  "Palantir": {
+    "group": "公司",
+    "title": "Palantir",
+    "description": "提供資料整合與分析軟體。EP711 的章名寫作 Palantir，段落中的相近拼法依上下文推測。",
+    "company": true,
+    "possible": [
+      "Pentier",
+      "Parentier",
+      "Parenteer",
+      "Pantheon"
+    ],
+    "related": [
+      "SI",
+      "主權AI"
+    ]
+  },
+  "主權AI": {
+    "group": "投資與產業用語",
+    "title": "主權 AI｜Sovereign AI",
+    "description": "強調自主掌握運算資源、資料與模型的能力。本集聚焦企業能否控制營運資料、持有模型權重並決定部署位置。",
+    "aliases": [
+      "Sovereign AI"
+    ],
+    "related": [
+      "地端部署",
+      "開放權重模型"
+    ]
+  },
+  "邊緣裝置": {
+    "group": "投資與產業用語",
+    "title": "邊緣裝置｜Edge Device",
+    "description": "在資料產生或使用的現場就能處理部分工作的設備。例如在筆電上直接將語音轉成文字，再把逐字稿送往雲端。",
+    "aliases": [
+      "Edge Device",
+      "Edge Devices"
+    ],
+    "related": [
+      "地端部署"
+    ]
+  },
+  "價值陷阱": {
+    "group": "股票與財務名詞",
+    "title": "價值陷阱",
+    "description": "股票按過去獲利或帳面資產衡量看似便宜，但獲利能力衰退或資產價值縮水，使原本預期的價值難以實現。",
+    "related": [
+      "PE Ratio",
+      "Fundamentals"
+    ]
   }
 }
