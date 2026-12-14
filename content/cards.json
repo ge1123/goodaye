@@ -780,7 +780,8 @@
     "description": "提供以 GPU 為主的雲端運算服務。",
     "company": true,
     "possible": [
-      "CoreWave"
+      "CoreWave",
+      "CoreWiF"
     ]
   },
   "ODM": {
@@ -1326,6 +1327,71 @@
     "description": "利用程式快速處理行情、決定報價或下單。訊息傳輸和執行延遲都可能改變成交結果。",
     "related": [
       "Quantitative Analysis"
+    ]
+  },
+  "Hedging": {
+    "group": "股票與財務名詞",
+    "title": "Hedging｜避險",
+    "description": "安排另一個部位，讓某項風險發生時，一邊的收益有機會抵銷另一邊的損失。兩家公司對原料價格的敏感度相反，仍可能同受需求下滑影響。",
+    "related": [
+      "Exposure",
+      "風控"
+    ],
+    "aliases": [
+      "避險"
+    ]
+  },
+  "流動性": {
+    "group": "股票與財務名詞",
+    "title": "流動性",
+    "description": "談市場時，指能否在短時間內以接近當前報價的價格成交所需數量。談資金時，指手邊能否及時調到錢支付需要的款項。",
+    "related": [
+      "Cash Flow",
+      "Leverage"
+    ]
+  },
+  "均線": {
+    "group": "股票與財務名詞",
+    "title": "移動平均線",
+    "description": "把每個交易日往前一段期間的平均價格連成線。例如五日簡單均線，每天取當天和前四個交易日的收盤價平均。",
+    "related": [
+      "扣底值",
+      "季線"
+    ]
+  },
+  "扣底值": {
+    "group": "股票與財務名詞",
+    "title": "扣底值",
+    "description": "計算新的簡單移動平均時，從舊視窗移出的那筆價格。新收盤價高於這筆價格，均線就上升。",
+    "related": [
+      "均線"
+    ]
+  },
+  "轉倉": {
+    "group": "股票與財務名詞",
+    "title": "轉倉",
+    "description": "把部位從一個標的移到另一個標的。談期貨到期時，通常指平掉近月合約，另建同方向的較遠月份部位，延續曝險。",
+    "related": [
+      "Exposure",
+      "Leverage"
+    ]
+  },
+  "Nebius": {
+    "group": "公司",
+    "title": "Nebius Group",
+    "description": "提供 AI 運算基礎設施與雲端服務。荷蘭母公司原名 Yandex N.V.，2024 年更名並將股票代號從 YNDX 改為 NBIS。",
+    "company": true,
+    "ticker": "NBIS",
+    "aliases": [
+      "NBIS"
+    ],
+    "possible": [
+      "Nabeus",
+      "Navius"
+    ],
+    "related": [
+      "NeoCloud",
+      "CoreWeave"
     ]
   }
 }
