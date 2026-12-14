@@ -1693,5 +1693,57 @@
       "流動性",
       "停損"
     ]
+  },
+  "MLCC": {
+    "group": "供應鏈名詞",
+    "title": "MLCC｜積層陶瓷電容器",
+    "description": "將陶瓷介電層與電極交錯堆疊製成的電容器，可用於電路濾波。討論缺貨時要分清尺寸、容量與耐壓規格。",
+    "related": [
+      "Component",
+      "Bottleneck"
+    ]
+  },
+  "邊際成本": {
+    "group": "股票與財務名詞",
+    "title": "邊際成本",
+    "description": "多提供一單位產品或服務所增加的成本。機房有空檔時，多出租一小時可能只多出電力和冷卻費用。若得另買設備，情況就不同。",
+    "related": [
+      "GPU Rental",
+      "Operating Leverage"
+    ]
+  },
+  "Jevons Paradox": {
+    "group": "投資與產業用語",
+    "title": "Jevons Paradox｜傑文斯悖論",
+    "description": "效率提高讓每次使用耗費的資源變少，卻可能誘發更多用途，最後消耗的資源總量反而增加。單看降價後用量上升，還無法確認有這種效果。",
+    "related": [
+      "Compute",
+      "GPU Rental"
+    ],
+    "aliases": [
+      "傑文斯悖論"
+    ],
+    "possible": [
+      "Japans Paradox",
+      "JFONDS Paradox"
+    ]
+  },
+  "Unwind": {
+    "group": "股票與財務名詞",
+    "title": "Unwind｜解除部位",
+    "description": "透過反向交易縮小或結束原有部位。例如賣出持股，或買回先前放空的股票。",
+    "related": [
+      "Long",
+      "Short",
+      "Leverage"
+    ]
+  },
+  "機會成本": {
+    "group": "股票與財務名詞",
+    "title": "機會成本",
+    "description": "做出選擇時，放棄的最佳替代方案所能帶來的價值。花錢旅行可能放棄投資收益，把錢留下來也可能錯過同行的機會。",
+    "related": [
+      "沉沒成本"
+    ]
   }
 }
