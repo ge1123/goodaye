@@ -448,8 +448,8 @@
   },
   "市場修正": {
     "group": "主委常用股市用語",
-    "title": "市場修正",
-    "description": "行情從先前高點回落。",
+    "title": "修正｜行情回落或調整",
+    "description": "談市場時指行情從先前高點回落。談到修正預測、做法或身體狀態時，則是按新資訊或目標調整。",
     "aliases": [
       "修正"
     ]
@@ -603,8 +603,8 @@
   },
   "SI": {
     "group": "投資與產業用語",
-    "title": "SI｜系統整合商",
-    "description": "為客戶整合軟硬體和服務的業者。",
+    "title": "SI｜系統整合商或超級智慧",
+    "description": "EP717 談供應商角色時，SI 指系統整合商，負責整合軟硬體和服務。EP707 的主持人則明說 SI 指 Super Intelligence（超級智慧）。",
     "company": false
   },
   "Market Cap": {
@@ -1588,6 +1588,110 @@
     "related": [
       "融資餘額",
       "Leverage"
+    ]
+  },
+  "長約": {
+    "group": "供應鏈名詞",
+    "title": "長約｜長期合約",
+    "description": "買賣雙方事先約定較長期間的交易條件。價格可以固定，也可以約定定期調整。",
+    "related": [
+      "Contract Price",
+      "Spot Price"
+    ],
+    "possible": [
+      "長魚"
+    ]
+  },
+  "載板": {
+    "group": "AI 與半導體名詞",
+    "title": "載板｜IC 封裝載板",
+    "description": "在封裝內支撐晶片，把晶片上密集的接點引到電路板，傳送訊號和電力。",
+    "related": [
+      "PCB",
+      "良率"
+    ]
+  },
+  "PCB": {
+    "group": "AI 與半導體名詞",
+    "title": "PCB｜印刷電路板",
+    "description": "利用板上的導電線路連接晶片封裝、連接器等電子零件。",
+    "related": [
+      "載板",
+      "CCL"
+    ]
+  },
+  "無塵室": {
+    "group": "供應鏈名詞",
+    "title": "無塵室｜Cleanroom",
+    "description": "控制空氣中微粒濃度的作業空間。建廠進度會影響生產設備何時能進場。",
+    "related": [
+      "設備股",
+      "Bottleneck"
+    ],
+    "aliases": [
+      "Clean Room",
+      "Cleanroom"
+    ]
+  },
+  "良率": {
+    "group": "供應鏈名詞",
+    "title": "良率",
+    "description": "通過指定檢驗的合格品占投入數量的比例。比較不同數字前要先對齊檢驗標準與製程階段。",
+    "related": [
+      "載板",
+      "Bottleneck"
+    ]
+  },
+  "TPU": {
+    "group": "AI 與半導體名詞",
+    "title": "TPU｜張量處理器",
+    "description": "Google 為加速機器學習運算設計的專用晶片。",
+    "related": [
+      "ASIC",
+      "Alphabet"
+    ]
+  },
+  "Intel": {
+    "group": "公司",
+    "title": "Intel｜英特爾",
+    "description": "設計及製造處理器，也提供晶圓代工與封裝服務。",
+    "related": [
+      "Foundry",
+      "載板"
+    ],
+    "company": true,
+    "ticker": "INTC"
+  },
+  "ASML": {
+    "group": "公司",
+    "title": "ASML｜艾司摩爾",
+    "description": "供應半導體微影設備，用於將電路圖案轉印到晶圓上的光阻層。",
+    "related": [
+      "Wafer",
+      "設備股"
+    ],
+    "company": true,
+    "ticker": "ASML"
+  },
+  "沉沒成本": {
+    "group": "股票與財務名詞",
+    "title": "沉沒成本",
+    "description": "已經付出且無法回收的成本。持股仍有市值，今天若繼續持有，便放棄了把這筆市值用在別處的機會。",
+    "related": [
+      "部位",
+      "停損"
+    ],
+    "possible": [
+      "沉默成本"
+    ]
+  },
+  "跌停": {
+    "group": "股票與財務名詞",
+    "title": "跌停",
+    "description": "價格跌到當天允許的下限。若買方願意承接的數量不足，部分賣單可能無法成交。",
+    "related": [
+      "流動性",
+      "停損"
     ]
   }
 }
