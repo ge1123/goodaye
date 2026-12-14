@@ -22,6 +22,7 @@ const groups = computed(() => [
       .map((k) => cards[k].group),
   ),
 ]);
+const expanded = ref<Record<number, boolean>>({});
 const modal = ref<HTMLDialogElement>(),
   history = ref<string[]>([]);
 const card = computed(() => cards[history.value.at(-1) ?? ""]);
@@ -45,14 +46,28 @@ function swipe(e: TouchEvent) {
       <h2 :id="'section' + i">{{ name }}</h2>
       <div v-html="episode.sections[i]"></div>
       <template v-if="name === '逐字稿節錄'">
+        <small class="hint">點擊時間查看解說，點擊畫線詞彙查看字卡。</small>
         <div
-          v-for="c in episode.clips"
-          :key="c.time"
+          v-for="(c, index) in episode.clips"
+          :key="index"
           class="passage"
           :class="c.importance"
         >
           <p>
-            <span class="stamp">{{ c.time }}</span
+            <button
+              v-if="c.meaning"
+              class="stamp"
+              type="button"
+              :aria-expanded="!!expanded[index]"
+              :aria-controls="'note-' + index"
+              :aria-label="
+                c.time + (expanded[index] ? ' 收合解說' : ' 展開解說')
+              "
+              @click="expanded[index] = !expanded[index]"
+            >
+              {{ c.time }}</button><span v-else class="stamp passive">{{
+              c.time
+            }}</span
             ><span class="verbatim"
               ><template v-if="c.mark"
                 >{{ c.quote.slice(0, c.quote.indexOf(c.mark))
@@ -69,12 +84,13 @@ function swipe(e: TouchEvent) {
               ><template v-else>{{ c.quote }}</template></span
             >
           </p>
-          <details v-if="c.meaning" class="note">
-            <summary>
-              <span aria-hidden="true">💡</span> 這段話在講什麼？<small
-                >AI 解說</small
-              >
-            </summary>
+          <div
+            v-if="c.meaning"
+            v-show="expanded[index]"
+            class="note"
+            :id="'note-' + index"
+          >
+            <small>💡 AI 解說</small>
             <div class="explanation">
               <h3 v-if="c.title">{{ c.title }}</h3>
               <p>{{ c.meaning }}</p>
@@ -99,7 +115,7 @@ function swipe(e: TouchEvent) {
                 </button>
               </div>
             </div>
-          </details>
+          </div>
         </div>
       </template>
       <div v-if="name === '提及的產業與標的'" class="chips">
