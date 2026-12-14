@@ -2,7 +2,9 @@
 
 [網站](https://ge1123.github.io/goodaye/) · [EP717](https://ge1123.github.io/goodaye/#/202611/717)
 
-非官方節目摘要。使用 Node.js 24，執行 npm ci 和 npm run dev。執行 npm run build 產生 dist。GitHub Pages 的 Source 設為 GitHub Actions，推送 main 即會部署。
+[v1.0.0](https://github.com/ge1123/goodaye/releases/tag/v1.0.0) · [維護規範](AGENTS.md) · [版本紀錄](CHANGELOG.md)
+
+非官方逐字稿閱讀工具。使用 Node.js 24，執行 npm ci 和 npm run dev。執行 npm run build 產生 dist。GitHub Pages 的 Source 設為 GitHub Actions，推送 main 即會部署。
 
 ## 閱讀
 
@@ -16,3 +18,9 @@
 - .transcript.json 每段用 time 和 text，章節起點附上 chapter 陣列，依序填原章節時間、名稱。
 - .explanations.json 每組用 start 及 end 指定首尾段落時間，notes 放解說陣列。detail 為 0 代表無案例。keys 引用 content/cards.json 的鍵。無解說則用空陣列。
 - 執行 npm run build 或重新啟動 npm run dev 更新索引。推送 main 後自動部署。
+
+## 來源與發布
+
+逐字稿核對網址為 `https://gooaye-notes.com/ep/{episode}?tab=tx`。例如 [EP722](https://gooaye-notes.com/ep/722?tab=tx)。完整公開文字依 [AGENTS.md](AGENTS.md) 第 05 節處理。範例連結不代表本站已收錄該集。
+
+一般內容更新只部署網站。正式版本遵循維護規範第 16 節，使用精確的發布提交訊息。確認 Pages 部署、標籤與 Release 指向同一個提交。

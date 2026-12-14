@@ -30,3 +30,37 @@ jobs:
           path: dist
       - id: publish
         uses: actions/deploy-pages@v4
+  release:
+    needs: publish
+    if: github.event_name == 'push' && startsWith(github.event.head_commit.message, 'Release v')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Publish matching version at the deployed commit
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MESSAGE: ${{ github.event.head_commit.message }}
+        run: |
+          set -euo pipefail
+          version=$(node -p "require('./package.json').version")
+          [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          tag="v$version"
+          [[ "$MESSAGE" == "Release $tag" ]]
+          node -e 'const l=require("./package-lock.json"); if ([l.version,l.packages[""].version].some(v=>v!==process.argv[1])) process.exit(1)' "$version"
+          awk -v heading="## $tag" '/^## / { if (found) exit; found=($0==heading); next } found' CHANGELOG.md > "$RUNNER_TEMP/notes.md"
+          grep -q '[^[:space:]]' "$RUNNER_TEMP/notes.md"
+          repo="repos/$GITHUB_REPOSITORY"
+          ref=$(gh api "$repo/git/matching-refs/tags/$tag" --jq ".[] | select(.ref == \"refs/tags/$tag\") | .object.sha")
+          if [[ -n "$ref" && "$ref" != "$GITHUB_SHA" ]]; then
+            echo "Tag already points to another commit" >&2
+            exit 1
+          fi
+          if ! gh api "$repo/releases/tags/$tag" --silent 2>/dev/null; then
+            gh api "$repo/releases" -f tag_name="$tag" -f target_commitish="$GITHUB_SHA" \
+              -f name="$tag" -F body=@"$RUNNER_TEMP/notes.md" --jq '.html_url'
+          fi
+          test "$(gh api "$repo/git/ref/tags/$tag" --jq .object.sha)" = "$GITHUB_SHA"
