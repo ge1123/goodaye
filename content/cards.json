@@ -2112,5 +2112,113 @@
     "company": true,
     "ticker": "東證 6976",
     "related": ["MLCC", "長短料"]
+  },
+  "BD": {
+    "group": "產業用語",
+    "title": "BD｜商務開發",
+    "description": "尋找合作對象、了解需求並洽談合作條件。本段指在海外接觸遊戲團隊的人員。",
+    "related": [
+      "創投"
+    ]
+  },
+  "創投": {
+    "group": "股票與財務名詞",
+    "title": "創投｜創業投資",
+    "description": "把資金投入成長初期的企業或團隊。投資人可能多年後才有機會出售持股，也可能無法收回本金。",
+    "related": [
+      "流動性",
+      "Cash Flow"
+    ]
+  },
+  "prototype": {
+    "group": "產業用語",
+    "title": "Prototype｜遊戲原型",
+    "description": "用最小可玩版本測試核心玩法。原型可以展示操作手感，離完整關卡、除錯與發行仍有一段距離。",
+    "related": [
+      "創投"
+    ]
+  },
+  "社交工程": {
+    "group": "產業用語",
+    "title": "社交工程",
+    "description": "利用信任、急迫感或權威感，誘使人透露資訊或同意不恰當的請求。",
+    "related": [
+      "資安",
+      "MFA"
+    ]
+  },
+  "OTP": {
+    "group": "產業用語",
+    "title": "OTP｜一次性密碼",
+    "description": "只能使用一次的驗證碼。判斷是否屬於多因素驗證，還要看整個登入流程使用哪些因素。",
+    "related": [
+      "MFA",
+      "資安"
+    ]
+  },
+  "MFA": {
+    "group": "產業用語",
+    "title": "MFA｜多因素驗證",
+    "description": "用至少兩種不同類別的因素核對身分，例如知道的密碼與持有的安全金鑰。兩組背熟的密碼仍屬同一類。",
+    "related": [
+      "OTP",
+      "社交工程"
+    ]
+  },
+  "OPEX": {
+    "group": "股票與財務名詞",
+    "title": "OPEX｜營運費用",
+    "description": "維持日常營運所發生的費用，例如當期的軟體服務費與員工訓練費。",
+    "related": [
+      "CAPEX",
+      "Cash Flow"
+    ]
+  },
+  "特殊目的收購公司": {
+    "group": "股票與財務名詞",
+    "title": "SPAC｜特殊目的收購公司",
+    "description": "先上市募資，再尋找營運中的企業進行合併。投資人最初買進時，合併對象可能還沒確定。",
+    "related": [
+      "IPO"
+    ],
+    "aliases": [
+      "Bill Ackman SPAC"
+    ]
+  },
+  "戴維斯雙殺": {
+    "group": "股票與財務名詞",
+    "title": "戴維斯雙殺",
+    "description": "每股盈餘下降時，市場願意付的本益比也下降，兩項變動會相乘。",
+    "related": [
+      "EPS",
+      "PE Ratio",
+      "Rerate"
+    ],
+    "possible": [
+      "戴維斯雙極"
+    ]
+  },
+  "Block Inc": {
+    "group": "公司",
+    "title": "Block｜原名 Square",
+    "description": "旗下有服務商家的 Square 支付工具和面向個人的 Cash App。",
+    "related": [
+      "Valuation"
+    ],
+    "company": true,
+    "ticker": "NYSE XYZ",
+    "aliases": [
+      "Square"
+    ]
+  },
+  "Teladoc": {
+    "group": "公司",
+    "title": "Teladoc Health",
+    "description": "提供遠距看診與慢性病照護等服務。",
+    "related": [
+      "Valuation"
+    ],
+    "company": true,
+    "ticker": "NYSE TDOC"
   }
 }
