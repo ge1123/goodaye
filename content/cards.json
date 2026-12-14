@@ -461,7 +461,8 @@
       "Cash Flow"
     ],
     "aliases": [
-      "Neo Cloud"
+      "Neo Cloud",
+      "Neo-Cloud"
     ]
   },
   "DRAM": {
@@ -703,5 +704,79 @@
     "title": "OpenAI",
     "description": "開發人工智慧模型與應用服務。",
     "company": true
+  },
+  "Double Booking": {
+    "title": "Double Booking｜重複下單",
+    "group": "供應鏈名詞",
+    "description": "為確保拿到貨，買方針對同一筆需求向多處預訂，讓訂單合計高於實際用量。",
+    "related": [
+      "Inventory",
+      "Lead Time"
+    ]
+  },
+  "Rack": {
+    "title": "Rack｜機櫃",
+    "group": "AI 與半導體名詞",
+    "description": "安裝伺服器、網路與供電設備的機櫃。不同規格的機櫃可能搭載不同數量的晶片。",
+    "aliases": [
+      "機櫃"
+    ],
+    "related": [
+      "GPU",
+      "Data Center"
+    ]
+  },
+  "季線": {
+    "title": "季線",
+    "group": "市場用語",
+    "description": "台股常用近 60 個交易日的收盤價平均值觀察約一季的價格走勢。",
+    "possible": [
+      "季限"
+    ]
+  },
+  "Nscale": {
+    "group": "公司",
+    "title": "Nscale",
+    "description": "提供 AI 運算基礎設施與雲端算力服務。",
+    "company": true,
+    "aliases": [
+      "N-scale"
+    ],
+    "possible": [
+      "NSCAL"
+    ]
+  },
+  "Dell": {
+    "group": "公司",
+    "title": "Dell",
+    "description": "提供伺服器、儲存設備及個人電腦。",
+    "company": true
+  },
+  "Vertiv": {
+    "group": "公司",
+    "title": "Vertiv",
+    "description": "提供資料中心供電與散熱設備。",
+    "company": true
+  },
+  "Caterpillar": {
+    "group": "公司",
+    "title": "Caterpillar",
+    "description": "製造工程機械與發電設備。",
+    "company": true
+  },
+  "AMD": {
+    "group": "公司",
+    "title": "AMD",
+    "description": "設計處理器與運算加速器。",
+    "company": true
+  },
+  "CoreWeave": {
+    "group": "公司",
+    "title": "CoreWeave",
+    "description": "提供以 GPU 為主的雲端運算服務。",
+    "company": true,
+    "possible": [
+      "CoreWave"
+    ]
   }
 }
