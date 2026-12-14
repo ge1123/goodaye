@@ -781,7 +781,8 @@
     "company": true,
     "possible": [
       "CoreWave",
-      "CoreWiF"
+      "CoreWiF",
+      "CoreVid"
     ]
   },
   "ODM": {
@@ -1532,5 +1533,61 @@
     "description": "生產合成樹脂的化工公司。節目舉的是股價連動的例子，沒有提到兩家公司共享訂單。",
     "company": true,
     "ticker": "4722"
+  },
+  "FSD": {
+    "group": "產業用語",
+    "title": "FSD｜Full Self-Driving（Supervised）",
+    "description": "Tesla 的駕駛輔助系統。監督版要求駕駛持續留意路況並準備接手。",
+    "related": [
+      "Tesla"
+    ]
+  },
+  "融資餘額": {
+    "group": "股票與財務名詞",
+    "title": "融資餘額",
+    "description": "投資人透過信用交易買進股票後，尚未償還的融資金額。某天的餘額變化同時受到新增融資和償還金額影響。",
+    "related": [
+      "Leverage",
+      "斷頭"
+    ]
+  },
+  "垃圾債": {
+    "group": "股票與財務名詞",
+    "title": "高收益債｜非投資等級債券",
+    "description": "市場俗稱垃圾債，指信用評等低於投資等級的債券。投資人通常要求較高的殖利率來補償違約風險。",
+    "related": [
+      "Cash Flow",
+      "Leverage"
+    ]
+  },
+  "Beta": {
+    "group": "股票與財務名詞",
+    "title": "Beta｜貝他係數",
+    "description": "衡量標的報酬對基準報酬的敏感度。若歷史 Beta 為 1.5，基準每變動 1%，估計與基準連動的部分約同向變動 1.5%。實際漲跌還受其他因素影響。",
+    "related": [
+      "Benchmark",
+      "Index"
+    ]
+  },
+  "SOXL": {
+    "group": "股票與財務名詞",
+    "title": "SOXL｜每日三倍做多半導體 ETF",
+    "description": "Direxion 發行的槓桿型基金，目標為費用扣除前達到 NYSE 半導體指數單日報酬的三倍。多日報酬會依每天的漲跌幅逐日複利累積。",
+    "related": [
+      "Leverage",
+      "Index"
+    ]
+  },
+  "資減": {
+    "group": "主委常用股市用語",
+    "title": "資減｜融資餘額減少",
+    "description": "指融資餘額比上一個交易日減少。減少的淨額無法直接看出有多少人退出市場。",
+    "possible": [
+      "肢減"
+    ],
+    "related": [
+      "融資餘額",
+      "Leverage"
+    ]
   }
 }
