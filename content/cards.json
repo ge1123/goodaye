@@ -2048,5 +2048,31 @@
     "related": ["光模組", "ATM"],
     "company": true,
     "ticker": "AAOI"
+  },
+  "CDS": {
+    "group": "股票與財務名詞",
+    "title": "CDS｜信用違約交換",
+    "description": "買方支付費用，把特定債務人的信用風險轉給賣方。發生契約約定的信用事件時，賣方依約給付。利差擴大代表取得保障的成本上升，無法據此推算違約日期。",
+    "related": ["流動性", "LTV"]
+  },
+  "Forecast": {
+    "group": "供應鏈名詞",
+    "title": "Forecast｜需求預估",
+    "description": "買方對未來各期可能需要多少貨的估計，供上下游安排備料與產能。預估量可以更新，實際承諾採購多少仍看合約與正式訂單。",
+    "related": ["Supply Chain", "Inventory", "下修"]
+  },
+  "字節跳動": {
+    "group": "公司",
+    "title": "字節跳動｜ByteDance",
+    "description": "經營抖音、TikTok 等服務的科技公司。本集從算力使用者的角度談它的需求變化，節目所述採購調整仍待確認。",
+    "related": ["Compute", "Data Center"],
+    "company": true
+  },
+  "再平衡": {
+    "group": "股票與財務名詞",
+    "title": "再平衡｜Rebalancing",
+    "description": "各項資產漲跌不一，實際比重會逐漸偏離目標。透過買賣或調整新增資金的分配，讓比重回到原先設定的範圍。",
+    "aliases": ["rebalance"],
+    "related": ["部位", "Exposure"]
   }
 }
