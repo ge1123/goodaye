@@ -20,7 +20,6 @@ const episodes = globSync("content/*/ep*.md")
       title,
       date,
       summary,
-      audio = "",
       clips = [],
       terms = Object.keys(cards),
     } = parse(header);
@@ -43,19 +42,28 @@ const episodes = globSync("content/*/ep*.md")
         const name = part.slice(0, end);
         toc.push(name);
         let text = part.slice(end);
-        if (name === "重要時間片段") {
+        if (name === "逐字稿節錄") {
           const [intro, ...examples] = text.split(/^### /m);
           text = intro;
           details.push(...examples.map((e) => render("### " + e)));
         }
         return render(text);
       });
+    const seconds = (time) =>
+      time.split(":").reduce((n, v) => n * 60 + Number(v), 0);
+    clips.sort((a, b) => seconds(a.time) - seconds(b.time));
     for (const c of clips) {
+      c.mark ??= "";
+      c.keys ??= [];
+      c.detail ??= 0;
+      c.flow ??= [];
+      c.importance ??= "normal";
       if (
         !/^\d+:[0-5]\d$/.test(c.time) ||
         !c.quote.includes(c.mark) ||
         c.detail > details.length ||
-        !audio.startsWith("https://")
+        !c.quote.trim() ||
+        (c.mark && !c.keys.length)
       )
         throw Error(c.title);
       for (const key of c.keys)
@@ -73,7 +81,6 @@ const episodes = globSync("content/*/ep*.md")
       sections,
       clips,
       details,
-      audio,
       terms,
     };
   })

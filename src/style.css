@@ -340,43 +340,98 @@ article ul {
   padding-left: 1.3em;
   margin-block: 1em;
 }
-.clip,
-.player {
-  border: 1px solid var(--line);
-  border-radius: 16px;
-  background: var(--paper);
-  padding: 1em;
-  margin-top: 1.2em;
-}
-.line,
 .chips,
-.bar,
-.explain {
+.bar {
   display: flex;
   align-items: center;
   gap: 0.6em;
   flex-wrap: wrap;
 }
-.line {
-  margin-bottom: 0.9em;
+.passage {
+  margin-top: 1.65em;
 }
-.play {
+.passage > p {
+  margin: 0;
+  line-height: 1.95;
+  text-indent: 0;
+}
+.stamp {
+  color: var(--soft);
+  font:
+    0.8em ui-monospace,
+    monospace;
+  margin-right: 0.85em;
   font-variant-numeric: tabular-nums;
-  color: var(--paper);
-  background: var(--green);
-  padding: 0 0.7em;
-  border-radius: 24px;
-  font-size: 0.84em;
 }
-.play:hover,
-.up:hover {
+.verbatim {
+  white-space: pre-wrap;
+}
+.core .verbatim {
+  background: #ffedac;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+.night .core .verbatim {
+  background: #5e4819;
+}
+.secondary .verbatim {
+  color: var(--soft);
+}
+.note {
+  margin: 0.32em 0 0 1.5em;
   color: var(--green);
+  font-size: 0.9em;
 }
-.quote {
-  font-size: 1.05em;
-  border-left: 3px solid var(--green);
-  padding-left: 0.8em;
-  margin: 0.55em 0;
+.note summary {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.4em;
+  cursor: pointer;
+  min-height: 44px;
+  font-weight: 600;
+  list-style: none;
+}
+.note summary::-webkit-details-marker {
+  display: none;
+}
+.note summary::after {
+  content: "＋";
+  margin-left: auto;
+}
+.note[open] summary::after {
+  content: "－";
+}
+.note[open] {
+  background: color-mix(in srgb, var(--mint) 68%, var(--paper));
+  border-radius: 10px;
+  padding: 0 0.85em 0.9em;
+}
+.explanation {
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+.explanation h3:first-child {
+  margin-top: 0.45em;
+}
+.explanation h4 {
+  margin-top: 1em;
+  font-weight: 700;
+}
+.note small {
+  font-size: 0.8em;
+  letter-spacing: 0;
+}
+@media (max-width: 760px) {
+  .note {
+    margin-left: 0.85em;
+  }
+  .note[open] {
+    padding-inline: 0.6em;
+  }
+  .note summary {
+    gap: 0.2em;
+  }
 }
 .chips {
   margin-top: 0.85em;
@@ -415,27 +470,8 @@ article ul {
 .chips button:hover {
   text-decoration: underline;
 }
-.explain,
 .bar {
   justify-content: space-between;
-}
-.explain {
-  width: 100%;
-  margin-top: 0.8em;
-  border-top: 1px solid var(--line);
-  padding-top: 0.6em;
-  color: var(--green);
-  font-weight: 650;
-  font-size: 0.92em;
-}
-audio {
-  width: 100%;
-}
-.player {
-  position: sticky;
-  top: 74px;
-  z-index: 1;
-  padding: 0.5em;
 }
 html:has(dialog[open]) {
   overflow: hidden;
@@ -469,18 +505,6 @@ dialog::backdrop {
   margin-bottom: 0.6em;
   outline: none;
 }
-.body li {
-  background: var(--mint);
-  padding: 0.4em 0.7em;
-  border-radius: 8px;
-}
-.body li + li {
-  margin-top: 0.5em;
-}
-.body li + li:before {
-  content: "↓　";
-  color: var(--green);
-}
 @media (max-width: 760px) {
   dialog {
     margin: auto 0 0;
@@ -503,16 +527,4 @@ dialog::backdrop {
   .body {
     padding: 1em;
   }
-  .player {
-    top: 62px;
-  }
-  .clip {
-    padding: 0.8em;
-  }
-}
-.player a {
-  font-size: 0.78em;
-}
-.clip {
-  scroll-margin-top: 280px;
 }
